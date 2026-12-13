@@ -1,0 +1,8 @@
+# 辛酸誰人知
+> 工廠人匿名說出工作辛酸的網站（台灣，繁體中文）。選部門、選一句話打卡，依「部門 × 流程」整理成痛點矩陣，並呈現老闆的觀點與最值得解決的痛點排行榜。
+
+- 首頁: https://xinsuan-whoknows.github.io/
+- 隱私與使用說明: https://xinsuan-whoknows.github.io/privacy.html
+- 涵蓋部門：生管、採購、倉管、製造、品管、設備、業務、人資、財務、老闆
+- 流程：接單、排程、備料、生產、檢驗、出貨、收款
+- 經營：賦產科技 Flow Chain Tech（flowchaintech.com）

@@ -1,0 +1,424 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>辛酸誰人知｜工廠人匿名說出口的地方</title>
+<meta name="description" content="工廠人的匿名樹洞：選部門、選一句你吞下去的話，喀一聲打卡，看見生管、採購、品管、製造各部門的辛酸矩陣，也聽聽老闆的無奈。不用註冊、不留名。">
+<link rel="canonical" href="https://xinsuan-whoknows.github.io/">
+<meta property="og:title" content="辛酸誰人知｜工廠人匿名說出口的地方">
+<meta property="og:description" content="選一句你吞下去的話，打卡，原來不是只有你。部門×流程辛酸矩陣、老闆的心酸、最值得解決的痛點排行榜。">
+<meta property="og:url" content="https://xinsuan-whoknows.github.io/">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#141516">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"辛酸誰人知","url":"https://xinsuan-whoknows.github.io/","inLanguage":"zh-Hant-TW","description":"工廠人匿名說出辛酸的網站，依部門與流程整理痛點，並呈現老闆的觀點與解決方案排行榜。"}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@600;800&family=Noto+Sans+TC:wght@400;700;900&family=LXGW+WenKai+TC&display=swap" rel="stylesheet">
+<style>
+/* VOICE: 一句話就好，不用解釋
+   IDEA: 打卡鐘。把吞下去的那句話寫在工卡上，「喀」一聲打卡，翻過來看到別人也一樣
+   COLOUR and TYPE: 夜班水泥灰＋工安黃＋鏽紅；Noto Sans TC 900、霞鶩文楷 寫在工卡上的字
+   LAYOUT: 一個畫面、一個動作；三步只用三個點表示 */
+:root{color-scheme:dark;--bg:#141516;--ink:#efeae2;--mute:#9e988e;--yel:#f2d14b;--rust:#e0603f;--card:#f4efe5}
+*{box-sizing:border-box;min-width:0}
+html,body{height:100%}
+body{margin:0;background:radial-gradient(800px 500px at 50% 110%,rgba(224,96,63,.22),transparent 65%),radial-gradient(circle,rgba(255,255,255,.03) 1px,transparent 1.5px) 0 0/22px 22px,var(--bg);color:var(--ink);font:16px/1.6 "Noto Sans TC",system-ui,sans-serif;display:flex;flex-direction:column;align-items:center;overflow-x:hidden}
+button{font:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--yel);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+header{width:100%;display:flex;justify-content:space-between;align-items:center;padding:16px 22px;border-bottom:4px solid transparent;border-image:repeating-linear-gradient(-45deg,var(--yel) 0 12px,#1b1b1b 12px 24px) 4}
+.brand{font-weight:900;font-size:20px;letter-spacing:2px}
+.nav{display:flex;gap:4px;flex-wrap:wrap;justify-content:flex-end}
+.nav button{border:1px solid #3a3c3d;background:#1d1f20;color:var(--mute);border-radius:999px;padding:6px 14px;font-weight:700;font-size:14px;min-height:38px;transition:.2s}
+.nav button:hover{color:var(--ink);border-color:#777}
+.nav button.on{background:var(--yel);color:#1b1b1b;border-color:var(--yel);box-shadow:0 0 12px rgba(242,209,75,.5)}
+@media (max-width:520px){header{flex-direction:column;gap:8px;align-items:flex-start}.nav{justify-content:flex-start}.nav button{padding:5px 11px;font-size:13px}}
+main{flex:1;width:min(640px,100%);display:flex;flex-direction:column;justify-content:center;align-items:center;gap:22px;padding:24px 18px 40px;text-align:center}
+h1{margin:0;font-weight:900;font-size:clamp(30px,6vw,48px);line-height:1.15}
+.sub{margin:0;color:var(--mute);font-size:16px}
+.scene{width:100%;perspective:1200px}
+.tc{position:relative;width:100%;min-height:230px;transform-style:preserve-3d;transition:transform .8s cubic-bezier(.4,1.4,.5,1)}
+.tc.flip{transform:rotateY(180deg)}
+.face{position:absolute;inset:0;backface-visibility:hidden;border-radius:6px;padding:22px 24px 20px;display:flex;flex-direction:column;box-shadow:6px 6px 0 #000a}
+.front{background:var(--card);color:#24211c}
+.front::before{content:"";position:absolute;left:24px;right:24px;top:52px;bottom:58px;background:repeating-linear-gradient(transparent 0 33px,#d9d0bf 33px 34px);pointer-events:none}
+.label{display:flex;justify-content:space-between;font:800 12px Inter,"Noto Sans TC";color:#8a8274;letter-spacing:1px}
+textarea{position:relative;flex:1;margin-top:12px;background:transparent;border:0;resize:none;color:#24211c;font:22px/34px "LXGW WenKai TC","Noto Sans TC",serif;outline:none}
+textarea::placeholder{color:#a79e8e}
+.stamp{position:absolute;right:22px;bottom:16px;font:800 13px Inter;color:var(--rust);border:2px solid var(--rust);border-radius:4px;padding:2px 8px;transform:rotate(-8deg) scale(2.4);opacity:0}
+.stamp.hit{animation:stamp .45s forwards}
+@keyframes stamp{60%{transform:rotate(-8deg) scale(.9);opacity:1}100%{transform:rotate(-8deg) scale(1);opacity:1}}
+.tc.shake{animation:shake .3s}
+@keyframes shake{30%{transform:translateY(6px)}60%{transform:translateY(-2px)}}
+.back{background:#24211d;border:1px solid #5a4d2a;transform:rotateY(180deg);justify-content:center;gap:10px;text-align:center}
+.big{font:900 clamp(40px,9vw,64px)/1 Inter,"Noto Sans TC";color:var(--yel)}
+.back p{margin:0;font-size:18px}
+.back .boss{font-family:"LXGW WenKai TC",serif;color:#d8cfbf;font-size:17px;border-top:1px dashed #5a4d2a;padding-top:10px;margin-top:4px}
+.go{background:var(--yel);color:#1b1b1b;border:0;border-radius:999px;padding:16px 44px;font-weight:900;font-size:20px;box-shadow:0 6px 0 #9c8323;transition:transform .1s,box-shadow .1s}
+.go:active{transform:translateY(4px);box-shadow:0 2px 0 #9c8323}
+.go:disabled{opacity:.4;cursor:default}
+.ghost{background:none;border:1px solid #555;color:var(--ink);border-radius:999px;padding:10px 22px;font-weight:700}
+.hint{font-size:13px;color:var(--mute)}
+.sos{display:none;width:100%;border:1px solid var(--rust);background:rgba(224,96,63,.12);border-radius:10px;padding:12px 14px;text-align:left;font-size:15px}
+.sos.on{display:block}
+.wall{display:none;width:100%;flex-direction:column;gap:10px}
+.wall.on{display:flex;animation:up .5s}
+@keyframes up{from{opacity:0;transform:translateY(16px)}}
+.mini{background:var(--card);color:#24211c;border-radius:4px;padding:12px 16px;text-align:left;display:flex;gap:12px;align-items:center;box-shadow:4px 4px 0 #0008}
+.mini span{flex:1;font:17px/1.5 "LXGW WenKai TC",serif}
+.me{border:1px solid #b8ae9c;background:#fff;border-radius:999px;padding:6px 12px;font-size:14px;color:#24211c;white-space:nowrap;min-height:40px}
+.me.on{background:var(--rust);border-color:var(--rust);color:#fff}
+.v2{display:none;width:min(1100px,100%);flex:1;flex-direction:column;gap:12px;padding:18px 16px 24px}
+.v2.on{display:flex;animation:up .5s}
+.v2 h2{margin:0;font-weight:900;font-size:clamp(24px,4vw,36px);line-height:1.15}
+.inds{display:flex;gap:6px;overflow-x:auto;padding-bottom:4px;scroll-snap-type:x mandatory}
+.inds button{flex:none;scroll-snap-align:start;border:1px solid #4a4c4d;background:#1d1f20;color:var(--ink);border-radius:999px;padding:8px 16px;font-weight:700;min-height:42px}
+.inds button.on{background:var(--yel);color:#1b1b1b;border-color:var(--yel)}
+.mxwrap{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:14px;align-items:start}
+.mx{display:grid;grid-template-columns:3.2em repeat(7,minmax(0,1fr));gap:3px}
+.mx .h{display:flex;align-items:center;justify-content:center;font-size:12.5px;font-weight:700;color:var(--mute);text-align:center;min-height:26px}
+.mx .c{border:0;border-radius:5px;min-height:34px;font:800 13px Inter;color:#1b1b1b;position:relative;transition:transform .15s}
+.mx .c:hover{transform:scale(1.08);z-index:2}
+.mx .c.sel{outline:3px solid #fff;outline-offset:-1px;z-index:3}
+.mx .c.you::after{content:"你";position:absolute;top:-9px;right:-6px;background:var(--rust);color:#fff;font:900 11px "Noto Sans TC";border-radius:999px;padding:1px 6px;box-shadow:0 0 10px var(--rust);animation:stamp .6s 3 alternate}
+.arrow{grid-column:2/-1;height:6px;background:linear-gradient(90deg,var(--rust),var(--yel));clip-path:polygon(0 30%,98% 30%,98% 0,100% 50%,98% 100%,98% 70%,0 70%)}
+.panel{background:#1d1f20;border:1px solid #3a3c3d;border-radius:12px;padding:16px;display:flex;flex-direction:column;gap:10px;text-align:left}
+.panel h3{margin:0;font-weight:900;font-size:20px}
+.panel .n{font:800 30px Inter;color:var(--yel)}
+.legend{display:flex;gap:10px;align-items:center;font-size:12px;color:var(--mute)}
+.legend i{display:inline-block;width:14px;height:14px;border-radius:3px;margin-right:3px;vertical-align:-2px}
+.row2{display:flex;gap:10px;flex-wrap:wrap;justify-content:center}
+@media (max-width:760px){.mxwrap{grid-template-columns:1fr}.mx{font-size:11px}.mx .h{font-size:11px}}
+.v3{display:none;width:min(980px,100%);flex:1;flex-direction:column;align-items:center;gap:16px;padding:22px 16px 28px;text-align:center}
+.v3.on{display:flex;animation:up .5s}
+.v3 h2{margin:0;font-weight:900;font-size:clamp(26px,5vw,42px);line-height:1.15}
+.bosscard{width:min(620px,100%);background:#2a2520;border:1px solid #6a5a2a;border-radius:6px;padding:24px;box-shadow:6px 6px 0 #000a;text-align:left;position:relative}
+.bosscard .label{color:#b9a46a}
+.bosscard q{display:block;margin-top:10px;font:900 clamp(22px,4vw,30px)/1.4 "Noto Sans TC";quotes:"「" "」";color:var(--ink)}
+.bl{width:min(620px,100%);display:flex;flex-direction:column;gap:8px}
+.bl .mini{background:#2a2520;color:var(--ink);border:1px solid #4d4330}
+.bl .me{background:#1b1b1b;color:var(--ink);border-color:#6a5a2a}
+.echo{display:none;width:100%;flex-direction:column;align-items:center;gap:14px}
+.echo.on{display:flex}
+.pair{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);gap:14px;align-items:center;width:100%}
+.pc{border-radius:6px;padding:18px 20px;text-align:left;box-shadow:5px 5px 0 #000a;font:19px/1.5 "LXGW WenKai TC",serif;min-height:120px}
+.pc small{display:block;font:800 12px Inter,"Noto Sans TC";letter-spacing:1px;margin-bottom:6px;opacity:.7}
+.pc.e{background:var(--card);color:#24211c;animation:inL .7s both}
+.pc.b{background:#2a2520;color:var(--ink);border:1px solid #6a5a2a;animation:inR .7s both}
+@keyframes inL{from{transform:translateX(-60px);opacity:0}}@keyframes inR{from{transform:translateX(60px);opacity:0}}
+.eq{width:58px;height:58px;border-radius:50%;display:grid;place-items:center;font:900 28px Inter;background:var(--yel);color:#1b1b1b;box-shadow:0 0 0 0 rgba(242,209,75,.7);animation:pulse 1.6s .7s infinite}
+@keyframes pulse{70%{box-shadow:0 0 0 22px rgba(242,209,75,0)}100%{box-shadow:0 0 0 0 rgba(242,209,75,0)}}
+.root{font:900 clamp(20px,3.6vw,28px)/1.4 "Noto Sans TC";max-width:30ch}
+.root mark{background:linear-gradient(transparent 55%,rgba(242,209,75,.45) 55%);color:inherit}
+@media (max-width:640px){.pair{grid-template-columns:1fr}.eq{justify-self:center}}
+.v4{display:none;width:min(1100px,100%);flex:1;flex-direction:column;gap:12px;padding:20px 16px 26px}
+.v4.on{display:flex;animation:up .5s}
+.v4 h2{margin:0;font-weight:900;font-size:clamp(24px,4vw,34px);line-height:1.15}
+.lbtop{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.tabs{display:flex;background:#1d1f20;border:1px solid #3a3c3d;border-radius:999px;padding:4px}
+.tabs button{border:0;background:none;color:var(--ink);border-radius:999px;padding:9px 18px;font-weight:900;min-height:42px}
+.tabs button.on{background:var(--yel);color:#1b1b1b}
+.who{margin-left:auto;border:1px solid #555;background:none;color:var(--ink);border-radius:999px;padding:8px 16px;font-weight:700;min-height:40px}
+.who.in{border-color:var(--mint,#57d9a3);color:#57d9a3}
+.lbwrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:14px;align-items:start}
+.lb{display:flex;flex-direction:column;gap:6px}
+.lr{display:grid;grid-template-columns:2.2em minmax(0,1fr) 4.5em;gap:10px;align-items:center;background:#1d1f20;border:1px solid #333637;border-radius:10px;padding:6px 12px;text-align:left;color:var(--ink);transition:transform .2s}
+.lr:hover{transform:translateX(4px)}
+.lr.sel{border-color:var(--yel);box-shadow:0 0 0 1px var(--yel)}
+.lr .rk{font:900 22px Inter;color:#777}
+.lr:nth-child(1) .rk{color:var(--yel)}.lr:nth-child(2) .rk{color:#d8d8d8}.lr:nth-child(3) .rk{color:#d08a4a}
+.lr b{display:block;font-weight:900;font-size:15px}
+.lr small{color:var(--mute);font-size:12px}
+.lr .bar{height:6px;border-radius:3px;margin-top:5px;background:linear-gradient(90deg,var(--rust),var(--yel));transition:width .6s}
+.lr .sc{font:800 18px Inter;text-align:right}
+.lr .you{background:var(--rust);color:#fff;font-size:11px;border-radius:999px;padding:0 6px;margin-left:6px;font-weight:900}
+.sol{background:#1d1f20;border:1px solid #3a3c3d;border-radius:12px;padding:16px;display:flex;flex-direction:column;gap:10px;text-align:left}
+.sol h3{margin:0;font-weight:900;font-size:20px}
+.sc2{display:flex;gap:10px}.sc2 div{flex:1;background:#141516;border-radius:8px;padding:8px 10px}.sc2 b{display:block;font:800 22px Inter;color:var(--yel)}.sc2 span{font-size:12px;color:var(--mute)}
+.si{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:10px;align-items:center;background:var(--card);color:#24211c;border-radius:4px;padding:10px 12px;box-shadow:3px 3px 0 #0008}
+.si span{font:16px/1.5 "LXGW WenKai TC",serif}.si small{display:block;font:600 11.5px Inter,"Noto Sans TC";color:#7a7265}
+.vote{border:1px solid #b8ae9c;background:#fff;border-radius:999px;padding:6px 12px;font:800 14px Inter,"Noto Sans TC";min-height:40px;color:#24211c;white-space:nowrap}
+.vote.on{background:var(--rust);border-color:var(--rust);color:#fff}
+.sol textarea{background:#0f1011;border:1px solid #4a4c4d;border-radius:10px;color:var(--ink);font:16px/1.5 "Noto Sans TC";padding:10px;resize:none;min-height:70px}
+.modal{position:fixed;inset:0;background:#000b;display:none;place-items:center;z-index:50;padding:16px}
+.modal.on{display:grid}
+.modal .box{background:#1d1f20;border:1px solid #555;border-radius:14px;padding:22px;width:min(380px,100%);display:flex;flex-direction:column;gap:12px;text-align:left}
+.modal input{background:#0f1011;border:1px solid #4a4c4d;border-radius:10px;color:var(--ink);font:16px "Noto Sans TC";padding:10px}
+@media (max-width:760px){.lbwrap{grid-template-columns:1fr}.who{margin-left:0}}
+.depts{width:100%;display:flex;flex-wrap:wrap;justify-content:center;gap:6px}@media (max-width:520px){.depts{flex-wrap:nowrap;justify-content:flex-start;overflow-x:auto;padding-bottom:4px;scroll-snap-type:x mandatory}}
+.dp{flex:none;scroll-snap-align:start;border:1px solid #4a4c4d;background:#1d1f20;color:var(--ink);border-radius:999px;padding:8px 16px;font-weight:900;min-height:42px}
+.dp.on{background:var(--rust);border-color:var(--rust);color:#fff}
+.chips{width:100%;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.chip{border:1px solid #4a4c4d;background:#1d1f20;color:var(--ink);border-radius:10px;padding:10px 12px;text-align:left;font-size:15px;line-height:1.45;min-height:48px;transition:.15s}
+.chip:hover{border-color:#888}
+.chip.on{background:var(--yel);color:#1b1b1b!important;border-color:var(--yel);font-weight:700}
+.chip.other{border-style:dashed;color:var(--mute)}
+.cnt{position:absolute;left:24px;bottom:18px;font:600 12px Inter;color:#8a8274}
+.warn{display:none;width:100%;border:1px solid var(--yel);background:rgba(242,209,75,.1);border-radius:10px;padding:10px 14px;font-size:14px;text-align:left}
+.warn.on{display:block}
+@media (max-width:520px){.chips{grid-template-columns:1fr}}
+.fac{width:100%;border:1px dashed #4a4c4d;border-radius:12px;padding:12px 14px;text-align:left;display:flex;flex-direction:column;gap:8px}
+.fac b{font-weight:900}
+.sz{display:flex;gap:6px;flex-wrap:wrap}
+.sz button{border:1px solid #4a4c4d;background:#1d1f20;color:var(--ink);border-radius:999px;padding:6px 14px;font-weight:700;min-height:38px}
+.sz button.on{background:var(--ink);color:#151718}
+.fac input{background:#0f1011;border:1px solid #4a4c4d;border-radius:10px;color:var(--ink);font:16px "Noto Sans TC",Inter;padding:9px 12px;width:100%}
+.fac .ok{font-size:13px}
+.facline{font-size:15px;color:#d8cfbf;border-top:1px dashed #5a4d2a;padding-top:8px;margin:4px 0 0}
+footer{padding:14px;font-size:12px;color:#6f6a62;text-align:center}
+</style>
+</head>
+<body>
+<header><div class="brand">辛酸誰人知</div><nav class="nav" id="nav" aria-label="頁面"><button data-g="0" class="on">說出口</button><button data-g="1">看大家</button><button data-g="2">老闆</button><button data-g="3">排行榜</button></nav></header>
+
+<main>
+ <div id="top">
+  <h1 id="q">今天，你吞下了哪一句話？</h1>
+  <p class="sub" id="s">不用署名。先選部門，再選一句最像你的。</p>
+ </div>
+
+ <div class="scene"><div class="tc" id="tc">
+  <div class="face front">
+   <div class="label"><span>工卡 No.<span id="no">0001</span></span><span id="clock">--:--</span></div>
+   <textarea id="txt" maxlength="50" readonly aria-label="你吞下去的那句話" placeholder="從下面選一句最像你的，或選「其他」自己寫。"></textarea><span class="cnt" id="cnt50"></span>
+   <div class="stamp" id="stamp">已打卡</div>
+  </div>
+  <div class="face back">
+   <div class="big" id="cnt">0</div>
+   <p>個工廠人，也有一樣的辛酸</p>
+   <p class="facline" id="facLine" hidden></p>
+   
+  </div>
+ </div></div>
+
+ <div class="depts" id="depts"></div>
+ <div class="chips" id="chips"></div>
+ <div class="fac" id="fac">
+  <div><b>說說你的工廠</b> <span class="sub" style="font-size:13px">選填，不會公開顯示。只用來統計同一家工廠有幾個人說過，滿 5 人才能一起聯署。</span></div>
+  <div class="sz" id="sz"><button data-s="s">20 人以下（免填）</button><button data-s="m">20–99 人</button><button data-s="l">100–499 人</button><button data-s="x">500 人以上</button></div>
+  <div id="facIn" hidden><input id="facName" maxlength="40" placeholder="工廠名稱，或 8 位數統編" autocomplete="off"><div class="ok" id="facOk"></div></div>
+ </div>
+ <div class="warn" id="warn"></div>
+ <div class="sos" id="sos"><b>先停一下，你很重要。</b> 撐不下去的時候，打給有人陪你的專線：安心專線 <b>1925</b>（24 小時）、生命線 <b>1995</b>、張老師 <b>1980</b>。</div>
+
+ <button class="go" id="go" disabled>喀！打卡</button>
+ <p class="hint" id="hint">自己寫的話限 50 字，人名、工廠名會自動遮掉</p>
+
+ <div class="wall" id="wall"></div>
+ <div class="row2"><button class="go" id="more" hidden>看看其他人 →</button><button class="ghost" id="again" hidden>再寫一張</button></div>
+</main>
+<section class="v2" id="v2" aria-label="辛酸矩陣">
+ <h2>大家的辛酸，卡在哪一站？</h2>
+ <p class="sub" style="margin:0">橫向是接單到收款，直向是部門。顏色越紅，說的人越多。點一格看看。</p>
+ <div class="inds" id="inds"></div>
+ <div class="mxwrap"><div><div class="mx" id="mx"></div>
+  <div class="legend" style="margin-top:8px"><span><i style="background:#3a3a33"></i>少</span><span><i style="background:#d7b445"></i>中</span><span><i style="background:#e0603f"></i>多</span><span style="margin-left:auto">示意資料</span></div></div>
+  <div class="panel" id="panel"></div></div>
+ <div class="row2"><button class="ghost" id="back">← 再寫一張</button></div>
+</section>
+<section class="v3" id="v3" aria-label="老闆的辛酸">
+ <h2>老闆也有說不出口的話</h2>
+ <p class="sub" id="v3sub" style="margin:0"></p>
+ <div class="bosscard"><div class="label"><span>老闆的工卡</span><span id="v3cell"></span></div><q id="bq"></q></div>
+ <div class="bl" id="bl"></div>
+ <button class="go" id="toEcho">你們說的，是同一件事嗎？</button>
+ <div class="echo" id="echo">
+  <div class="pair"><div class="pc e"><small>你說</small><span id="es"></span></div><div class="eq">=</div><div class="pc b"><small>老闆說</small><span id="bs"></span></div></div>
+  <p class="root" id="root"></p>
+  <p class="sub" style="margin:0">兩邊天天共事，卻沒看過同一份資料，只能互相猜。</p>
+  <div class="row2"><button class="ghost" id="v3back">← 看別格</button><button class="go" id="toLB">看排行榜 →</button></div>
+ </div>
+</section>
+<section class="v4" id="v4" aria-label="排行榜">
+ <h2>哪些辛酸，最值得先解決？</h2>
+ <div class="lbtop"><div class="tabs" id="tabs"><button data-t="v" class="on">最有效益價值</button><button data-t="e">最有情緒價值</button></div><button class="who" id="who">登入</button></div>
+ <p class="sub" id="lbhint" style="margin:0;text-align:left"></p>
+ <div class="lbwrap"><div class="lb" id="lb"></div><div class="sol" id="sol"></div></div>
+ <div class="row2"><button class="ghost" id="v4again">← 再寫一張</button></div>
+</section>
+<div class="modal" id="login" role="dialog" aria-modal="true" aria-labelledby="lgT"><div class="box">
+ <h3 id="lgT" style="margin:0;font-weight:900">登入，才能提供解決方案與投票</h3>
+ <p class="sub" style="margin:0;font-size:14px">示意：單機版只要取一個暱稱。正式版會用 LINE 或 Google 登入，一個帳號每個方案只能投一票。</p>
+ <input id="nick" maxlength="12" placeholder="你的暱稱，例如：夜班老鳥">
+ <div class="row2" style="justify-content:flex-end"><button class="ghost" id="lgX">取消</button><button class="go" id="lgOK" style="font-size:17px;padding:10px 26px">登入</button></div>
+</div></div>
+<footer>辛酸誰人知 V1・目前其他人的辛酸、人數與票數為示意，你寫的只存在你這台裝置；雲端版準備中。・<a href="privacy.html" style="color:inherit">隱私與使用說明</a>・心裡很難受時：安心專線 1925（24 小時）</footer>
+
+<script>
+{
+const $=s=>document.querySelector(s);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const mask=t=>t.replace(/[一-龥]{1,2}(主任|經理|課長|組長|廠長|老闆|董事長|總經理|副理|領班)/g,'某$1').replace(/[一-龥A-Za-z]{2,8}(公司|工廠|企業|科技|實業)/g,'某$1').replace(/09\d{2}-?\d{3}-?\d{3}/g,'＊＊＊');
+const SOS=['想死','不想活','活不下去','自殺','結束生命','撐不下去','輕生'];
+// 示意：依關鍵字配一組「大家也這樣說」與「老闆那邊可能在想」
+const TOPIC=[
+ {k:['插單','排程','計畫','急單','交期'],n:138,boss:'老闆可能在想：「客戶不等人，不接急單，工廠就沒了。」',o:['早上排好的計畫，下午就全亂了。','每天開會都在吵誰的單先做。','急單一來，前面的單全部往後推。']},
+ {k:['缺料','料','採購','供應商'],n:96,boss:'老闆可能在想：「為什麼缺料總是最後一刻才知道？」',o:['料晚到三天，線停著等。','帳上有料，倉庫就是找不到。','缺料停線，最後算我們效率差。']},
+ {k:['加班','假日','做不完','人手'],n:211,boss:'老闆可能在想：「我也不想付加班費，可是人就是補不進來。」',o:['加班變常態，假日也被叫回來。','新人教一週就走，老員工一直補位。','做不完的永遠是現場。']},
+ {k:['不良','客訴','品質','檢驗'],n:74,boss:'老闆可能在想：「客訴一來，我只想知道誰要負責。」',o:['不良是上一站造成的，卻算在我們這站。','同一個不良，兩個人判法不一樣。','客訴一來先找人罵。']},
+ {k:['薪水','薪資','加薪','獎金','考績'],n:183,boss:'老闆可能在想：「成本一直漲，接單越來越難。」',o:['薪水好幾年沒調了。','做多做少都一樣。','考績怎麼打的沒人說得清。']},
+ {k:['負責','扛','承擔','沒人','擺爛'],n:65,boss:'老闆可能在想：「我問誰負責，全場安靜。」',o:['做多錯多，不做不錯。','出事了大家先找誰的錯。','說了也沒用，老闆不會改。']}
+];
+const DEF={n:120,boss:'老闆可能在想：「沒人跟我說，我怎麼知道哪裡有問題？」',o:['說了也沒用，老闆不會改。','加班變常態，假日也被叫回來。','計畫天天被插單打亂。']};
+const pick=t=>TOPIC.find(x=>x.k.some(k=>t.includes(k)))||DEF;
+let no=1;try{no=+localStorage.getItem('xs2_no')||1}catch(e){}
+const pad=n=>String(n).padStart(4,'0');
+$('#no').textContent=pad(no);
+const tick=()=>{const d=new Date();$('#clock').textContent=String(d.getHours()).padStart(2,'0')+':'+String(d.getMinutes()).padStart(2,'0')};tick();setInterval(tick,15000);
+const dots=i=>document.querySelectorAll('#nav button').forEach((d,k)=>d.classList.toggle('on',k===i));
+const DCH={
+'生管':[['早上排好的計畫，下午就被插單打亂。','排程'],['夾在業務跟現場中間，兩邊都在罵我。','排程'],['料沒到，排程表等於白排。','備料'],['放假也在想排程，怕線停掉。','排程'],['現場說人不夠、刀具不夠，排了也做不出來。','生產'],['進度要自己一站一站跑去問。','生產'],['每個人都說自己的單最急。','排程'],['前一任做三個月就走，交接只有一週。','排程']],
+'採購':[['缺料的時候，大家才想到採購。','備料'],['請購單規格沒寫清楚，買錯又怪我。','備料'],['供應商交期一直延，我只能一直催。','備料'],['研發嫌料太貴，業務要更便宜。','備料'],['急件天天有，供應商都被我催怕了。','備料'],['被當成只會殺價的人。','備料'],['料到了沒人收，放在門口好幾天。','備料'],['原料突然漲價，上面怪我沒先備。','備料']],
+'倉管':[['帳上有料，倉庫就是找不到。','備料'],['每個人都說急，要我先發他的料。','備料'],['盤點對不起來，月底又要加班。','備料'],['出貨前一小時才說少一箱。','出貨'],['堆位不夠，貨只能放走道。','出貨'],['領料不開單，最後帳算我的。','備料'],['先進先出做不到，過期料我來背。','備料'],['裝櫃前一天，大家一起通宵。','出貨']],
+'製造':[['加班變常態，假日也常被叫回來。','生產'],['做不完的，永遠是現場。','生產'],['一天換好幾次線，產量還要照算。','生產'],['新人教一週就走，老員工一直補位。','生產'],['主管只看數字，不看我們卡在哪。','生產'],['夜班的人好像不存在。','生產'],['異常報上去，沒人來處理。','生產'],['又搬重又悶熱，身體一年比一年差。','生產']],
+'品管':[['不良是上一站造成的，客訴卻算我們這站。','檢驗'],['擋貨被罵，放行出事也被罵。','檢驗'],['同一個不良，兩個人判法不一樣。','檢驗'],['責任一堆，權限沒有。','檢驗'],['趕出貨時，標準就被要求放寬。','檢驗'],['進料有問題，採購說先用再說。','備料'],['客訴報告要寫得好看，不能寫實話。','檢驗'],['抽檢做不完，還要趕報表。','檢驗']],
+'設備':[['機台壞了報修，等兩天才有人來。','生產'],['備品不讓買，壞了才怪我修太慢。','生產'],['保養時間被生產擠掉，最後變大修。','生產'],['一個人顧整個廠的機台。','生產'],['半夜機台當機，電話就打來。','生產'],['操作不當弄壞的，說是機台問題。','生產'],['換模換線全靠我，沒人願意學。','生產'],['改善提案寫了，預算永遠排不到。','生產']],
+'業務':[['客戶一改單，我得當壞人去跟現場講。','接單'],['答應客戶的交期，工廠根本做不到。','接單'],['業績壓力在我，現場卻說我亂接單。','接單'],['樣品催了三次，還是排不進去。','排程'],['要報價，成本資料沒人給我。','接單'],['出貨延誤，客戶只打給我一個人。','出貨'],['客訴回來，我要先道歉再查原因。','檢驗'],['獎金看業績，交期卻不在我手上。','接單']],
+'人資':[['人一直招不到，現場怪我。','生產'],['新人來三天就走，訓練白做。','生產'],['加班時數要壓，工作卻做不完。','生產'],['主管不想講的事，都丟給我處理。','生產'],['考績制度，沒人看得懂。','生產'],['排班表一改再改，大家都怨。','生產'],['薪資說要保密，結果大家都知道。','生產'],['勞檢要來了，才想到要補資料。','生產']],
+'財務':[['出貨單和發票對不上，月底一起對帳。','收款'],['客戶貨款一拖再拖。','收款'],['請款單據每次都缺東缺西。','收款'],['現金不夠，老闆問我錢去哪了。','收款'],['成本算不出來，因為現場沒回報。','生產'],['月結前，大家才把單據丟給我。','收款'],['退貨折讓，沒人通知財務。','出貨'],['報價成本被要求「算漂亮一點」。','接單']],
+'老闆':[['我問誰負責，全場安靜。','排程'],['不接急單，工廠就沒了。','接單'],['人找不到，找到了也留不住。','生產'],['加班費付了，大家還是不開心。','生產'],['客戶的罰款單，只寄給我一個人。','出貨'],['月底最怕的，是現金。','收款'],['我不知道現場到底卡在哪。','生產'],['想交給下一代，沒人想接。','排程']]
+};
+let dept=null,pickMeta=null;
+const BAN=[/https?:\/\//i,/www\./i,/\.(com|net|tw|cc|xyz)\b/i,/加\s*(賴|line|LINE)/,/line\s*id/i,/私訊/,/投資|保證獲利|穩賺|借貸|貸款|博弈|娛樂城|代購|日領|兼職日薪|虛擬幣|USDT/i,/0\d{1,2}-?\d{6,8}/];
+const CURSE=/(幹你娘|王八蛋|雞掰|垃圾人)/g;
+function drawChips(){const D=Object.keys(DCH);
+ $('#depts').innerHTML=D.map(d=>`<button class="dp ${d===dept?'on':''}" data-d="${d}">${d==='老闆'?'我是老闆':d}</button>`).join('');
+ $('#chips').innerHTML=dept?DCH[dept].map((c,i)=>`<button class="chip" data-c="${i}">${esc(c[0])}</button>`).join('')+'<button class="chip other" data-c="o">其他：我自己寫（50 字內）</button>':'<p class="sub" style="grid-column:1/-1;margin:6px 0">先點上面你的部門，就會出現大家最常說的 8 句。</p>'}
+drawChips();
+let fsize=null;
+const ubnOk=s=>{if(!/^\d{8}$/.test(s))return false;const w=[1,2,1,2,1,2,4,1];let sum=0;for(let i=0;i<8;i++){const x=+s[i]*w[i];sum+=Math.floor(x/10)+x%10}return sum%5===0||(s[6]==='7'&&(sum+1)%5===0)};
+$('#sz').onclick=e=>{const b=e.target.closest('[data-s]');if(!b)return;fsize=fsize===b.dataset.s?null:b.dataset.s;$('#sz').querySelectorAll('button').forEach(x=>x.classList.toggle('on',x.dataset.s===fsize));$('#facIn').hidden=!fsize||fsize==='s';if(!$('#facIn').hidden)$('#facName').focus()};
+$('#facName').oninput=()=>{const v=$('#facName').value.trim();$('#facOk').innerHTML=!v?'':/^\d+$/.test(v)?(ubnOk(v)?'<span style="color:#57d9a3">✓ 統編格式正確</span>（正式版會從賦展的工廠資料帶出廠名）':'<span style="color:var(--yel)">統編是 8 位數字，這組看起來不對</span>'):'正式版會從賦展的工廠資料自動帶出統編'};
+
+$('#depts').onclick=e=>{const b=e.target.closest('[data-d]');if(!b)return;dept=b.dataset.d;pickMeta=null;$('#txt').value='';$('#txt').readOnly=true;$('#go').disabled=true;drawChips()};
+
+$('#chips').onclick=e=>{const b=e.target.closest('[data-c]');if(!b)return;$('#chips').querySelectorAll('.chip').forEach(x=>x.classList.toggle('on',x===b));$('#warn').classList.remove('on');
+ const t=$('#txt');if(b.dataset.c==='o'){pickMeta=null;t.readOnly=false;t.value='';t.placeholder='寫一句就好，50 字內';t.focus();$('#cnt50').textContent='0 / 50'}else{const c=DCH[dept][+b.dataset.c];pickMeta={d:dept,p:c[1]};t.readOnly=true;t.value=c[0];$('#cnt50').textContent=''}
+ $('#go').disabled=!t.value.trim()};
+
+$('#txt').oninput=()=>{$('#go').disabled=!$('#txt').value.trim();$('#cnt50').textContent=$('#txt').value.length+' / 50';$('#warn').classList.remove('on')};
+function countUp(el,to){const t0=performance.now();const f=t=>{const p=Math.min(1,(t-t0)/900);el.textContent=Math.round(to*(1-Math.pow(1-p,3)));if(p<1)requestAnimationFrame(f)};requestAnimationFrame(f)}
+$('#go').onclick=()=>{
+ let raw=$('#txt').value.trim();if(!raw)return;if(BAN.some(r=>r.test(raw))){$('#warn').innerHTML='<b>這句話不能送出。</b>這裡不能放連結、電話、LINE、投資或借貸廣告。改一下再打卡就好。';$('#warn').classList.add('on');return}raw=raw.replace(CURSE,m=>'＊'.repeat(m.length));$('#chips').style.display='none';$('#depts').style.display='none';$('#fac').style.display='none';$('#cnt50').textContent='';
+ const t=mask(raw);$('#txt').value=t;$('#txt').readOnly=true;
+ $('#go').disabled=true;$('#tc').classList.add('shake');$('#stamp').classList.add('hit');
+ try{localStorage.setItem('xs2_no',no+1);const a=JSON.parse(localStorage.getItem('xs2_mine')||'[]');a.unshift({t,at:Date.now()});localStorage.setItem('xs2_mine',JSON.stringify(a.slice(0,50)))}catch(e){}
+ if(SOS.some(w=>raw.includes(w)))$('#sos').classList.add('on');
+ const tp=pick(raw);const fv=$('#facName').value.trim();you={t,d:pickMeta?pickMeta.d:(dept||best(raw,DK,'製造')),p:pickMeta?pickMeta.p:best(raw,PK,'生產'),fac:(fsize&&fsize!=='s'&&fv)?fv:null,size:fsize};
+ if(you.fac){const n=2+hash(you.fac)%3;$('#facLine').hidden=false;$('#facLine').textContent=`你的工廠：已有 ${n+1} 位同事說過（示意），滿 5 位就能一起聯署。`}else{$('#facLine').hidden=true}
+ setTimeout(()=>{
+  $('#tc').classList.add('flip');countUp($('#cnt'),youCount());
+  $('#q').textContent='你不是一個人。';$('#s').textContent='這句話，已經被收進來了。';
+  $('#go').hidden=true;$('#hint').textContent='有同感就按「我也是」';
+ },700);
+ setTimeout(()=>{
+  $('#wall').innerHTML=tp.o.map(o=>`<div class="mini"><span>${esc(o)}</span><button class="me">我也是</button></div>`).join('');
+  $('#wall').classList.add('on');$('#again').hidden=false;$('#more').hidden=false;
+  $('#wall').querySelectorAll('.me').forEach(b=>b.onclick=()=>{b.classList.toggle('on');b.textContent=b.classList.contains('on')?'我也是 ✓':'我也是'});
+ },1700);
+};
+
+const DEPTS=['業務','生管','採購','倉管','製造','設備','品管','人資','財務','老闆'];
+const PROCS=['接單','排程','備料','生產','檢驗','出貨','收款'];
+const DK={'業務':['客戶','報價','改單','業務','訂單'],'生管':['排程','插單','計畫','進度','生管','急單','先做'],'採購':['採購','供應商','缺料','到貨'],'倉管':['倉庫','庫存','盤點','找不到','料帳','配件'],'製造':['加班','產線','現場','做不完','產量'],'設備':['機台','報修','維修','保養','故障','壞了'],'品管':['不良','客訴','品質','檢驗','判定','重工'],'人資':['新人','薪水','薪資','考績','請假','離職','獎金','加薪','排班'],'財務':['發票','對帳','帳款','收款','請款'],'老闆':['負責','承擔','扛','擺爛','沒人']};
+const PK={'接單':['客戶','訂單','報價','改單','接單','交期'],'排程':['排程','插單','計畫','先做','開會','急單'],'備料':['缺料','採購','供應商','到貨','齊套'],'生產':['加班','產線','機台','生產','產量','做不完','新人','薪水','薪資','加薪'],'檢驗':['不良','檢驗','品質','客訴','判定'],'出貨':['出貨','包裝','裝櫃'],'收款':['發票','對帳','收款','帳款','請款']};
+const best=(t,K,d)=>{let b=d,n=0;for(const[k,w]of Object.entries(K)){const c=w.filter(x=>t.includes(x)).length;if(c>n){n=c;b=k}}return b};
+const INDS=[['全部製造業',{}],['金屬扣件',{'生管|排程':3,'品管|檢驗':2,'業務|接單':2}],['紡織製鞋',{'製造|生產':3,'生管|排程':2,'人資|生產':2}],['電子組裝',{'採購|備料':3,'品管|檢驗':2,'生管|排程':2}],['食品',{'品管|檢驗':3,'人資|生產':2,'倉管|出貨':2}],['塑膠射出',{'設備|生產':3,'製造|生產':2,'品管|檢驗':1}],['機械設備',{'採購|備料':3,'業務|接單':2,'倉管|出貨':2}]];
+const BASE={'業務|接單':5,'生管|排程':6,'採購|備料':5,'倉管|備料':3,'倉管|出貨':3,'製造|生產':6,'設備|生產':3,'品管|檢驗':5,'製造|檢驗':2,'人資|生產':4,'財務|收款':3,'老闆|排程':3,'老闆|接單':3,'生管|生產':2,'業務|出貨':2,'採購|生產':2};
+const SAY={'接單':['客戶隨口一改，業務就答應了，現場最後才知道。','交期答應得太快，現場只能硬趕。'],'排程':['早上排好的計畫，下午就被插單打亂。','每天開會都在吵誰的單先做。'],'備料':['料晚到三天，線停著等。','帳上有料，倉庫裡就是找不到。'],'生產':['加班變常態，假日也被叫回來。','機台壞了報修，等兩天才有人來。','新人教一週就走，老員工一直補位。'],'檢驗':['不良是上一站造成的，卻算在我們這站。','同一個不良，兩個人判法不一樣。'],'出貨':['出貨前一小時才發現少一箱配件。','裝櫃前一天大家通宵。'],'收款':['出貨單和發票對不上，月底一起加班對帳。']};
+const BOSS={'接單':'不接急單，工廠就沒了。','排程':'我問誰負責，全場安靜。','備料':'為什麼缺料總是最後一刻才知道？','生產':'人就是補不進來，我也很急。','檢驗':'客訴一來，我只想知道誰要負責。','出貨':'交期延誤，賠的是我。','收款':'錢收不回來，薪水要怎麼發？'};
+let ind=0,sel=null,you=null;
+const hash=s=>{let x=0;for(const c of s)x=(x*31+c.charCodeAt(0))%9973;return x};
+const val=(d,p)=>{const k=d+'|'+p;const b=BASE[k]||0;const boost=(INDS[ind][1][k]||0)*4;if(!b&&!boost)return (hash(k+ind)%9===0)?1+hash(k)%3:0;return Math.round((b*6+boost*6)*(ind?.55:1)+hash(k+ind)%9)};
+const col=(v,m)=>{if(!v)return'#262829';const r=v/m;return r>.7?'#e0603f':r>.45?'#ea8a43':r>.2?'#d7b445':'#4d4b3a'};
+function drawMx(){const vals={};let m=1;for(const d of DEPTS)for(const p of PROCS){let v=val(d,p);if(you&&you.d===d&&you.p===p)v=ind?v+1:youCount();vals[d+'|'+p]=v;m=Math.max(m,v)}
+ if(!sel){sel=you?you.d+'|'+you.p:Object.entries(vals).sort((a,b)=>b[1]-a[1])[0][0]}
+ $('#mx').innerHTML='<span></span>'+PROCS.map(p=>`<span class="h">${p}</span>`).join('')+'<span></span><div class="arrow"></div>'+DEPTS.map(d=>`<span class="h">${d}</span>`+PROCS.map(p=>{const k=d+'|'+p,v=vals[k];return `<button class="c ${k===sel?'sel':''} ${you&&you.d+'|'+you.p===k?'you':''}" style="background:${col(v,m)}" data-k="${k}" aria-label="${d} ${p} ${v} 人">${v||''}</button>`}).join('')).join('');
+ $('#inds').innerHTML=INDS.map((x,i)=>`<button class="${i===ind?'on':''}" data-i="${i}">${x[0]}</button>`).join('');
+ drawPanel(vals[sel])}
+function drawPanel(v){const[d,p]=sel.split('|');const isYou=you&&you.d===d&&you.p===p;const own=(DCH[d]||[]).filter(x=>x[1]===p).map(x=>x[0]).filter(x=>!you||x!==you.t);const says=(own.length?own:(SAY[p]||[])).slice(0,3);
+ $('#panel').innerHTML=`<div class="sub" style="margin:0">${esc(INDS[ind][0])}</div><h3>${esc(d)} × ${esc(p)}</h3><div><span class="n">${v||0}</span> 人這樣說</div>
+ ${isYou?`<div class="mini" style="border:2px solid var(--rust)"><span>${esc(you.t)}</span><b style="color:var(--rust);font-size:13px">你</b></div>`:''}
+ ${says.map(s=>`<div class="mini"><span>${esc(s)}</span><button class="me">我也是</button></div>`).join('')||'<p class="sub">這格還沒有人說。</p>'}
+ <button class="go" id="toBoss" style="font-size:17px;padding:12px 20px">老闆那邊怎麼說 →</button>`;
+ $('#toBoss').onclick=showBoss;
+ $('#panel').querySelectorAll('.me').forEach(b=>b.onclick=()=>{b.classList.toggle('on');b.textContent=b.classList.contains('on')?'我也是 ✓':'我也是'})}
+$('#mx').onclick=e=>{const b=e.target.closest('[data-k]');if(!b)return;sel=b.dataset.k;drawMx()};
+$('#inds').onclick=e=>{const b=e.target.closest('[data-i]');if(!b)return;ind=+b.dataset.i;sel=you?you.d+'|'+you.p:null;drawMx()};
+$('#more').onclick=()=>{sel=null;go(1)};
+$('#back').onclick=()=>{show(0);$('#again').click()};
+
+const BL={'接單':['不接急單，工廠就沒了。','客戶一句話，我要賭整個月的產能。','價錢壓到見骨，我還得笑著接。'],'排程':['我問誰負責，全場安靜。','我也不想插單，可是大客戶我得罪不起。','每個主管都說自己的單最急。'],'備料':['為什麼缺料總是最後一刻才知道？','料備多了怕呆料，備少了怕停線。','供應商不給面子，我也只能等。'],'生產':['人就是補不進來，我也很急。','加班費我付了，大家還是不開心。','我不知道現場到底卡在哪。'],'檢驗':['客訴一來，我只想知道誰要負責。','一張客訴，可能就是一整年的單。','每個人都說不是自己的問題。'],'出貨':['交期延誤，賠的是我。','出貨前一天才跟我說有問題。','客戶的罰款單，只寄給我一個人。'],'收款':['錢收不回來，薪水要怎麼發？','帳對不起來，我連賺賠都不知道。','月底最怕的是現金。']};
+const ROOT={'接單':'業務答應的，和工廠做得到的，沒有<mark>先對齊</mark>。','排程':'插單沒有規則：誰能插、最晚幾點、犧牲哪張，<mark>沒人說得清</mark>。','備料':'上線前沒確認齊套，缺料<mark>到線上才爆</mark>。','生產':'現場的異常沒有路<mark>即時傳上去</mark>，只能靠加班補。','檢驗':'判定標準不一致，責任<mark>回不到源頭</mark>。','出貨':'前面漏掉的，全部<mark>擠到最後一刻</mark>。','收款':'單據對不上，問題<mark>月底才一次爆發</mark>。'};
+function showBoss(){const[d,p]=sel.split('|');const L=BL[p];
+ show(2);$('#echo').classList.remove('on');$('#toEcho').hidden=false;
+ $('#v3sub').textContent=INDS[ind][0]+'・'+d+' × '+p;$('#v3cell').textContent=p;$('#bq').textContent=L[0];
+ $('#bl').innerHTML=L.slice(1).map(s=>`<div class="mini"><span>${esc(s)}</span><button class="me">我懂</button></div>`).join('');
+ $('#bl').querySelectorAll('.me').forEach(b=>b.onclick=()=>{b.classList.toggle('on');b.textContent=b.classList.contains('on')?'我懂 ✓':'我懂'});
+ const mineHere=you&&you.d===d&&you.p===p;
+ $('#es').textContent=mineHere?you.t:(SAY[p]||['說了也沒用。'])[0];$('#bs').textContent=L[0];$('#root').innerHTML='其實是同一件事：'+ROOT[p];
+ scrollTo(0,0)}
+$('#toEcho').onclick=()=>{$('#toEcho').hidden=true;const e=$('#echo');e.classList.remove('on');e.offsetHeight;e.classList.add('on');e.scrollIntoView({behavior:'smooth',block:'center'})};
+$('#v3back').onclick=()=>go(1);
+
+const PROB=[
+ {k:'生管|排程',t:'插單打亂排程',v:92,e:1240,s:[['插單截止時間定在下午 2 點，之後的單排到隔天。','夜班老鳥',34],['插單要業務主管簽核，並寫明要犧牲哪一張單。','生管十年',21]]},
+ {k:'採購|備料',t:'缺料到最後一刻才知道',v:88,e:860,s:[['上線前 3 天做齊套檢查，缺什麼列給採購追。','倉庫阿明',27]]},
+ {k:'業務|接單',t:'客戶改單，現場最後才知道',v:80,e:540,s:[['改單只走一個窗口，每天固定時間公告。','品保小陳',12]]},
+ {k:'品管|檢驗',t:'不良責任推來推去',v:74,e:690,s:[['不良品貼上源頭站別標籤，每週公布前三名。','QC 阿芳',18]]},
+ {k:'人資|生產',t:'新人留不住，老員工一直補位',v:70,e:1120,s:[['新人第一週配固定師傅，帶滿一個月師傅有獎金。','組長 K',25]]},
+ {k:'倉管|出貨',t:'出貨前才發現少配件',v:66,e:410,s:[['出貨前一天用齊套表點檢，缺料亮紅燈。','出貨組',9]]},
+ {k:'製造|生產',t:'加班變常態',v:61,e:1530,s:[['每週統計加班原因，前三名原因開會解決。','現場班長',30]]},
+ {k:'財務|收款',t:'月底對帳對不上',v:52,e:300,s:[['出貨單和發票用同一個編號，每週對帳一次。','會計 Amy',7]]}
+];
+let tab='v',lsel=0,user=null,votes={},extra={};
+try{user=localStorage.getItem('xs5_user');votes=JSON.parse(localStorage.getItem('xs5_votes')||'{}');extra=JSON.parse(localStorage.getItem('xs5_sols')||'{}')}catch(e){}
+const save=()=>{try{localStorage.setItem('xs5_votes',JSON.stringify(votes));localStorage.setItem('xs5_sols',JSON.stringify(extra));user&&localStorage.setItem('xs5_user',user)}catch(e){}};
+const emo=p=>p.e+(you&&you.d+'|'+you.p===p.k?1:0);
+const sols=p=>[...p.s.map((x,i)=>({id:p.k+'#'+i,t:x[0],by:x[1],n:x[2]})),...(extra[p.k]||[])].map(s=>({...s,n:s.n+(votes[s.id]?1:0)})).sort((a,b)=>b.n-a.n);
+const ranked=()=>[...PROB].sort((a,b)=>tab==='v'?b.v-a.v:emo(b)-emo(a));
+function drawLB(){const L=ranked(),m=tab==='v'?L[0].v:emo(L[0]);
+ $('#lbhint').textContent=tab==='v'?'效益分＝影響的人數 × 每次造成的損失（停線、加班、重工），解決了省最多。分數為示意。':'情緒分＝按「我也是」的次數，最多人心有戚戚焉。數字為示意。';
+ $('#lb').innerHTML=L.map((p,i)=>{const sc=tab==='v'?p.v:emo(p);const mine=you&&you.d+'|'+you.p===p.k;return `<button class="lr ${PROB.indexOf(p)===lsel?'sel':''}" data-i="${PROB.indexOf(p)}"><span class="rk">${i+1}</span><span><b>${esc(p.t)}${mine?'<span class="you">你也說過</span>':''}</b><small>${esc(p.k.replace('|',' × '))}・${sols(p).length} 個解決方案</small><div class="bar" style="width:${sc/m*100}%"></div></span><span class="sc">${sc.toLocaleString()}</span></button>`}).join('');
+ $('#who').textContent=user?'✓ '+user:'登入';$('#who').classList.toggle('in',!!user);drawSol()}
+function drawSol(){const p=PROB[lsel],S=sols(p);
+ $('#sol').innerHTML=`<h3>${esc(p.t)}</h3><div class="sc2"><div><b>${p.v}</b><span>效益分</span></div><div><b>${emo(p).toLocaleString()}</b><span>我也是</span></div></div>
+ <div class="sub" style="margin:0;font-size:14px">大家提的解決方案（票數為示意）</div>
+ ${S.map(s=>`<div class="si"><span>${esc(s.t)}<small>${esc(s.by)}</small></span><button class="vote ${votes[s.id]?'on':''}" data-v="${esc(s.id)}">👍 ${s.n}</button></div>`).join('')}
+ <textarea id="mysol" maxlength="80" placeholder="${user?'你會怎麼解決？寫一句就好':'登入後就能提供你的解決方案'}"></textarea>
+ <button class="go" id="solGo" style="font-size:17px;padding:12px 20px">${user?'送出我的方案':'登入後提供解決方案'}</button>`;
+ $('#sol').querySelectorAll('.vote').forEach(b=>b.onclick=()=>{if(!user)return openLogin();const id=b.dataset.v;votes[id]?delete votes[id]:votes[id]=1;save();drawLB()});
+ $('#solGo').onclick=()=>{if(!user)return openLogin();const t=$('#mysol').value.trim();if(!t){$('#mysol').focus();return}(extra[p.k]=extra[p.k]||[]).push({id:p.k+'#u'+Date.now(),t:mask(t),by:user,n:0});save();drawLB()}}
+function openLogin(){$('#login').classList.add('on');$('#nick').value=user||'';$('#nick').focus()}
+$('#lgX').onclick=()=>$('#login').classList.remove('on');
+$('#lgOK').onclick=()=>{const n=$('#nick').value.trim();if(!n){$('#nick').focus();return}user=n.slice(0,12);save();$('#login').classList.remove('on');drawLB()};
+$('#nick').onkeydown=e=>{if(e.key==='Enter')$('#lgOK').click()};
+$('#login').onclick=e=>{if(e.target.id==='login')$('#login').classList.remove('on')};
+document.addEventListener('keydown',e=>{if(e.key==='Escape')$('#login').classList.remove('on')});
+$('#who').onclick=()=>{if(user){user=null;try{localStorage.removeItem('xs5_user')}catch(e){}drawLB()}else openLogin()};
+$('#tabs').onclick=e=>{const b=e.target.closest('[data-t]');if(!b)return;tab=b.dataset.t;$('#tabs').querySelectorAll('button').forEach(x=>x.classList.toggle('on',x===b));drawLB()};
+$('#lb').onclick=e=>{const b=e.target.closest('[data-i]');if(!b)return;lsel=+b.dataset.i;drawLB()};
+$('#toLB').onclick=()=>{const i=PROB.findIndex(p=>p.k===sel);lsel=i<0?0:i;show(3);drawLB();scrollTo(0,0)};
+$('#v4again').onclick=()=>{show(0);$('#again').click()};
+
+function show(i){document.querySelector('main').style.display=i===0?'':'none';['v2','v3','v4'].forEach((id,k)=>$('#'+id).classList.toggle('on',k+1===i));dots(i)}
+function go(i){
+ if(i===0){show(0);if($('#tc').classList.contains('flip')){}scrollTo(0,0);return}
+ if(i===1){show(1);drawMx();scrollTo(0,0);return}
+ if(i===2){if(!sel){drawMx()}showBoss();return}
+ if(i===3){const k=PROB.findIndex(p=>p.k===sel);if(k>=0)lsel=k;show(3);drawLB();scrollTo(0,0)}}
+$('#nav').onclick=e=>{const b=e.target.closest('[data-g]');if(b)go(+b.dataset.g)};
+
+const youCount=()=>{const s=ind;ind=0;const v=Math.max(val(you.d,you.p),11)+1;ind=s;return v};
+
+$('#again').onclick=()=>{
+ no++;$('#no').textContent=pad(no);$('#tc').classList.remove('flip','shake');$('#stamp').classList.remove('hit');
+ $('#txt').readOnly=true;$('#txt').value='';$('#txt').placeholder='從下面選一句最像你的，或選「其他」自己寫。';$('#chips').style.display='';$('#depts').style.display='';$('#fac').style.display='';pickMeta=null;drawChips();$('#warn').classList.remove('on');$('#go').hidden=false;$('#go').disabled=true;$('#wall').classList.remove('on');$('#wall').innerHTML='';
+ $('#again').hidden=true;$('#more').hidden=true;$('#sos').classList.remove('on');dots(0);
+ $('#q').textContent='今天，你吞下了哪一句話？';$('#s').textContent='不用署名。先選部門，再選一句最像你的。';$('#hint').textContent='自己寫的話限 50 字，人名、工廠名會自動遮掉';$('#txt').focus();
+};
+}
+</script>
+</body>
+</html>
