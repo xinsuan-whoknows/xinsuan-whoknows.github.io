@@ -32,6 +32,8 @@ header{width:100%;display:flex;justify-content:space-between;align-items:center;
 .nav{display:flex;gap:4px;flex-wrap:wrap;justify-content:flex-end}
 .nav button{border:1px solid #3a3c3d;background:#1d1f20;color:var(--mute);border-radius:999px;padding:6px 14px;font-weight:700;font-size:14px;min-height:38px;transition:.2s}
 .nav button:hover{color:var(--ink);border-color:#777}
+.nav .art{border:1px solid #e0603f;color:#fff;background:#3a1f18;border-radius:999px;padding:6px 14px;font-weight:700;font-size:14px;min-height:38px;display:inline-flex;align-items:center;text-decoration:none}
+.nav .art:hover{background:#e0603f}
 .nav button.on{background:var(--yel);color:#1b1b1b;border-color:var(--yel);box-shadow:0 0 12px rgba(242,209,75,.5)}
 @media (max-width:520px){header{flex-direction:column;gap:8px;align-items:flex-start}.nav{justify-content:flex-start}.nav button{padding:5px 11px;font-size:13px}}
 main{flex:1;width:min(640px,100%);display:flex;flex-direction:column;justify-content:center;align-items:center;gap:22px;padding:24px 18px 40px;text-align:center}
@@ -170,7 +172,7 @@ footer{padding:14px;font-size:12px;color:#6f6a62;text-align:center}
 </style>
 </head>
 <body>
-<header><div class="brand">辛酸誰人知</div><nav class="nav" id="nav" aria-label="頁面"><button data-g="0" class="on">說出口</button><button data-g="1">看大家</button><button data-g="2">老闆</button><button data-g="3">排行榜</button></nav></header>
+<header><div class="brand">辛酸誰人知</div><nav class="nav" id="nav" aria-label="頁面"><button data-g="0" class="on">說出口</button><button data-g="1">看大家</button><button data-g="2">老闆</button><button data-g="3">排行榜</button><a class="art" href="shengguan.html">生管 8 句</a></nav></header>
 
 <main>
  <div id="top">
@@ -204,6 +206,7 @@ footer{padding:14px;font-size:12px;color:#6f6a62;text-align:center}
 
  <button class="go" id="go" disabled>喀！打卡</button>
  <p class="hint" id="hint">自己寫的話限 50 字，人名、工廠名會自動遮掉</p>
+ <a href="shengguan.html" style="color:#f2d14b;font-weight:700;font-size:15px">你是生管嗎？看〈生管最常吞下的 8 句話〉和改善方法 →</a>
 
  <div class="wall" id="wall"></div>
  <div class="row2"><button class="go" id="more" hidden>看看其他人 →</button><button class="ghost" id="again" hidden>再寫一張</button></div>
