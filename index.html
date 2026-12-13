@@ -168,6 +168,18 @@ textarea::placeholder{color:#a79e8e}
 .fac input{background:#0f1011;border:1px solid #4a4c4d;border-radius:10px;color:var(--ink);font:16px "Noto Sans TC",Inter;padding:9px 12px;width:100%}
 .fac .ok{font-size:13px}
 .facline{font-size:15px;color:#d8cfbf;border-top:1px dashed #5a4d2a;padding-top:8px;margin:4px 0 0}
+.live{display:inline-flex;align-items:center;gap:8px;margin-top:10px;font:700 14px "Noto Sans TC";color:var(--ink);background:#1d1f20;border:1px solid #3a3c3d;border-radius:999px;padding:5px 14px}
+.live i{width:9px;height:9px;border-radius:50%;background:#57d9a3;box-shadow:0 0 8px #57d9a3;animation:blink 1.6s infinite}
+@keyframes blink{50%{opacity:.35}}
+.src{grid-column:1/-1;margin:2px 0 0;font-size:12.5px;color:var(--mute);text-align:left}
+.inds2{display:flex;gap:6px;flex-wrap:wrap}
+.inds2 button{border:1px solid #4a4c4d;background:#1d1f20;color:var(--ink);border-radius:999px;padding:6px 12px;font-weight:700;min-height:36px;font-size:14px}
+.inds2 button.on{background:var(--ink);color:#151718}
+.mini .k{font:800 12px Inter,"Noto Sans TC";color:#7a7265;white-space:nowrap}
+.reply{width:min(620px,100%);display:flex;flex-direction:column;gap:8px;text-align:left;border:1px dashed #6a5a2a;border-radius:10px;padding:12px 14px}
+.reply textarea{background:#0f1011;border:1px solid #4a4c4d;border-radius:10px;color:var(--ink);font:16px/1.5 "Noto Sans TC";padding:10px;resize:none;min-height:60px}
+.rp{background:#2a2520;border:1px solid #4d4330;border-radius:6px;padding:8px 12px;font:16px/1.5 "LXGW WenKai TC",serif}
+.empty{color:var(--mute);font-size:14px;margin:0}
 footer{padding:14px;font-size:12px;color:#6f6a62;text-align:center}
 </style>
 </head>
@@ -178,6 +190,7 @@ footer{padding:14px;font-size:12px;color:#6f6a62;text-align:center}
  <div id="top">
   <h1 id="q">今天，你吞下了哪一句話？</h1>
   <p class="sub" id="s">不用署名。先選部門，再選一句最像你的。</p>
+  <div class="live" id="live" hidden><i></i><span id="liveT"></span></div>
  </div>
 
  <div class="scene"><div class="tc" id="tc">
@@ -188,7 +201,7 @@ footer{padding:14px;font-size:12px;color:#6f6a62;text-align:center}
   </div>
   <div class="face back">
    <div class="big" id="cnt">0</div>
-   <p>個工廠人，也有一樣的辛酸</p>
+   <p id="cntT">個工廠人，也有一樣的辛酸</p>
    <p class="facline" id="facLine" hidden></p>
    
   </div>
@@ -197,8 +210,9 @@ footer{padding:14px;font-size:12px;color:#6f6a62;text-align:center}
  <div class="depts" id="depts"></div>
  <div class="chips" id="chips"></div>
  <div class="fac" id="fac">
-  <div><b>說說你的工廠</b> <span class="sub" style="font-size:13px">選填，不會公開顯示。只用來統計同一家工廠有幾個人說過，滿 5 人才能一起聯署。</span></div>
+  <div><b>說說你的工廠</b> <span class="sub" style="font-size:13px">選填，不會公開顯示。行業用來分行業看辛酸；工廠名稱只用來統計同一家有幾個人說過，滿 5 人才能一起聯署。</span></div>
   <div class="sz" id="sz"><button data-s="s">20 人以下（免填）</button><button data-s="m">20–99 人</button><button data-s="l">100–499 人</button><button data-s="x">500 人以上</button></div>
+  <div class="inds2" id="ind2"></div>
   <div id="facIn" hidden><input id="facName" maxlength="40" placeholder="工廠名稱，或 8 位數統編" autocomplete="off"><div class="ok" id="facOk"></div></div>
  </div>
  <div class="warn" id="warn"></div>
@@ -216,7 +230,7 @@ footer{padding:14px;font-size:12px;color:#6f6a62;text-align:center}
  <p class="sub" style="margin:0">橫向是接單到收款，直向是部門。顏色越紅，說的人越多。點一格看看。</p>
  <div class="inds" id="inds"></div>
  <div class="mxwrap"><div><div class="mx" id="mx"></div>
-  <div class="legend" style="margin-top:8px"><span><i style="background:#3a3a33"></i>少</span><span><i style="background:#d7b445"></i>中</span><span><i style="background:#e0603f"></i>多</span><span style="margin-left:auto">示意資料</span></div></div>
+  <div class="legend" style="margin-top:8px"><span><i style="background:#3a3a33"></i>少</span><span><i style="background:#d7b445"></i>中</span><span><i style="background:#e0603f"></i>多</span><span style="margin-left:auto">真實打卡・少於 3 人不顯示數字</span></div></div>
   <div class="panel" id="panel"></div></div>
  <div class="row2"><button class="ghost" id="back">← 再寫一張</button></div>
 </section>
@@ -225,11 +239,13 @@ footer{padding:14px;font-size:12px;color:#6f6a62;text-align:center}
  <p class="sub" id="v3sub" style="margin:0"></p>
  <div class="bosscard"><div class="label"><span>老闆的工卡</span><span id="v3cell"></span></div><q id="bq"></q></div>
  <div class="bl" id="bl"></div>
+ <p class="src" style="text-align:center;margin:0">老闆的話整理自網路上老闆們公開的心聲；按「我懂」會記進雲端。</p>
  <button class="go" id="toEcho">你們說的，是同一件事嗎？</button>
  <div class="echo" id="echo">
   <div class="pair"><div class="pc e"><small>你說</small><span id="es"></span></div><div class="eq">=</div><div class="pc b"><small>老闆說</small><span id="bs"></span></div></div>
   <p class="root" id="root"></p>
   <p class="sub" style="margin:0">兩邊天天共事，卻沒看過同一份資料，只能互相猜。</p>
+  <div class="reply"><b>我是老闆，我想回一句（匿名）</b><div id="reps"></div><textarea id="repT" maxlength="80" placeholder="例如：插單我會先說清楚要犧牲哪一張。80 字內"></textarea><button class="go" id="repGo" style="font-size:16px;padding:10px 22px;align-self:flex-end">送出回應</button><div class="hint" id="repMsg"></div></div>
   <div class="row2"><button class="ghost" id="v3back">← 看別格</button><button class="go" id="toLB">看排行榜 →</button></div>
  </div>
 </section>
@@ -242,17 +258,32 @@ footer{padding:14px;font-size:12px;color:#6f6a62;text-align:center}
 </section>
 <div class="modal" id="login" role="dialog" aria-modal="true" aria-labelledby="lgT"><div class="box">
  <h3 id="lgT" style="margin:0;font-weight:900">登入，才能提供解決方案與投票</h3>
- <p class="sub" style="margin:0;font-size:14px">示意：單機版只要取一個暱稱。正式版會用 LINE 或 Google 登入，一個帳號每個方案只能投一票。</p>
+ <p class="sub" style="margin:0;font-size:14px">取一個暱稱就能提方案和投票。暱稱會顯示在你的方案下面，請不要用真名。同一台裝置每個方案一票。</p>
  <input id="nick" maxlength="12" placeholder="你的暱稱，例如：夜班老鳥">
  <div class="row2" style="justify-content:flex-end"><button class="ghost" id="lgX">取消</button><button class="go" id="lgOK" style="font-size:17px;padding:10px 26px">登入</button></div>
 </div></div>
-<footer>辛酸誰人知 V1・目前其他人的辛酸、人數與票數為示意，你寫的只存在你這台裝置；雲端版準備中。・<a href="shengguan.html" style="color:inherit">生管最常吞下的 8 句話</a>・<a href="privacy.html" style="color:inherit">隱私與使用說明</a>・心裡很難受時：安心專線 1925（24 小時）</footer>
+<footer>辛酸誰人知 V2・人數、票數、方案、老闆回應都是大家真實送出的；句子選項整理自網路上工廠人的公開心得。・<a href="shengguan.html" style="color:inherit">生管最常吞下的 8 句話</a>・<a href="privacy.html" style="color:inherit">隱私與使用說明</a>・心裡很難受時：安心專線 1925（24 小時）</footer>
 
 <script>
 {
 const $=s=>document.querySelector(s);
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const mask=t=>t.replace(/[一-龥]{1,2}(主任|經理|課長|組長|廠長|老闆|董事長|總經理|副理|領班)/g,'某$1').replace(/[一-龥A-Za-z]{2,8}(公司|工廠|企業|科技|實業)/g,'某$1').replace(/09\d{2}-?\d{3}-?\d{3}/g,'＊＊＊');
+const API='https://script.google.com/macros/s/AKfycbwz_COlaOhaX1gb6vcR65blc4F9vqvNocguDwTkj7tlKtGMxlTdoYZNJwvgU_o2YEMN/exec';
+let S={cnt:{},sol:[],rep:[],today:0,total:0,recent:[]};
+const C=k=>+(S.cnt[k]||0);
+const bumpL=k=>{S.cnt[k]=(S.cnt[k]||0)+1};
+const ld=(k,d)=>{try{return JSON.parse(localStorage.getItem(k)||d)}catch(e){return JSON.parse(d)}};
+const sv=(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}};
+let meDone=ld('xs_me','{}');
+async function send(o){try{const r=await fetch(API,{method:'POST',body:JSON.stringify(o),headers:{'Content-Type':'text/plain;charset=utf-8'}});return await r.json()}catch(e){return {ok:false,err:'net'}}}
+async function load(){try{const r=await fetch(API,{cache:'no-store'});const j=await r.json();if(j&&j.ok){S=j;S.cnt=S.cnt||{};onData()}}catch(e){}}
+function liveText(){const el=document.querySelector('#live');if(!el)return;el.hidden=false;document.querySelector('#liveT').textContent=S.today>0?`今天已有 ${S.today} 人打卡・累計 ${S.total} 張工卡`:(S.total>0?`累計 ${S.total} 張工卡・今天你來當第一個`:'剛開始收集，你可以是第一個說出口的人')}
+function onData(){liveText();if(document.querySelector('#v2').classList.contains('on'))drawMx();if(document.querySelector('#v4').classList.contains('on'))drawLB();if(document.querySelector('#v3').classList.contains('on')&&sel)drawReps()}
+const cntTag=n=>n>=3?`<span class="k">${n} 人</span>`:'';
+function rowHTML(text,d,p,sid,label){const on=meDone[sid];return `<div class="mini"><span>${esc(text)}</span>${cntTag(C('s:'+sid))}<button class="me ${on?'on':''}" data-me="${esc(sid)}" data-md="${esc(d)}" data-mp="${esc(p)}" data-lb="${label}">${on?label+' ✓':label}</button></div>`}
+const meRow=(d,i)=>rowHTML(DCH[d][i][0],d,DCH[d][i][1],d+i,'我也是');
+function bindMe(root){root.querySelectorAll('[data-me]').forEach(b=>b.onclick=()=>{const sid=b.dataset.me;if(meDone[sid])return;meDone[sid]=1;sv('xs_me',meDone);b.classList.add('on');b.textContent=b.dataset.lb+' ✓';bumpL('c:'+b.dataset.md+'|'+b.dataset.mp);bumpL('s:'+sid);send({a:'me',d:b.dataset.md,p:b.dataset.mp,sid})})}
 const SOS=['想死','不想活','活不下去','自殺','結束生命','撐不下去','輕生'];
 // 示意：依關鍵字配一組「大家也這樣說」與「老闆那邊可能在想」
 const TOPIC=[
@@ -287,9 +318,12 @@ const BAN=[/https?:\/\//i,/www\./i,/\.(com|net|tw|cc|xyz)\b/i,/加\s*(賴|line|L
 const CURSE=/(幹你娘|王八蛋|雞掰|垃圾人)/g;
 function drawChips(){const D=Object.keys(DCH);
  $('#depts').innerHTML=D.map(d=>`<button class="dp ${d===dept?'on':''}" data-d="${d}">${d==='老闆'?'我是老闆':d}</button>`).join('');
- $('#chips').innerHTML=dept?DCH[dept].map((c,i)=>`<button class="chip" data-c="${i}">${esc(c[0])}</button>`).join('')+'<button class="chip other" data-c="o">其他：我自己寫（50 字內）</button>':'<p class="sub" style="grid-column:1/-1;margin:6px 0">先點上面你的部門，就會出現大家最常說的 8 句。</p>'}
+ $('#chips').innerHTML=dept?DCH[dept].map((c,i)=>`<button class="chip" data-c="${i}">${esc(c[0])}</button>`).join('')+'<button class="chip other" data-c="o">其他：我自己寫（50 字內）</button><p class="src">這 8 句整理自網路上工廠人的公開心得；旁邊的人數是大家在這裡真的按過的。</p>':'<p class="sub" style="grid-column:1/-1;margin:6px 0">先點上面你的部門，就會出現大家最常說的 8 句。</p>'}
 drawChips();
-let fsize=null;
+let fsize=null,find=null;
+const IND=['金屬扣件','紡織製鞋','電子組裝','食品','塑膠射出','機械設備','其他製造'];
+const drawInd=()=>{document.querySelector('#ind2').innerHTML='<span class="sub" style="font-size:13px;align-self:center">行業：</span>'+IND.map(x=>`<button class="${x===find?'on':''}" data-n="${x}">${x}</button>`).join('')};drawInd();
+document.querySelector('#ind2').onclick=e=>{const b=e.target.closest('[data-n]');if(!b)return;find=find===b.dataset.n?null:b.dataset.n;drawInd()};
 const ubnOk=s=>{if(!/^\d{8}$/.test(s))return false;const w=[1,2,1,2,1,2,4,1];let sum=0;for(let i=0;i<8;i++){const x=+s[i]*w[i];sum+=Math.floor(x/10)+x%10}return sum%5===0||(s[6]==='7'&&(sum+1)%5===0)};
 $('#sz').onclick=e=>{const b=e.target.closest('[data-s]');if(!b)return;fsize=fsize===b.dataset.s?null:b.dataset.s;$('#sz').querySelectorAll('button').forEach(x=>x.classList.toggle('on',x.dataset.s===fsize));$('#facIn').hidden=!fsize||fsize==='s';if(!$('#facIn').hidden)$('#facName').focus()};
 $('#facName').oninput=()=>{const v=$('#facName').value.trim();$('#facOk').innerHTML=!v?'':/^\d+$/.test(v)?(ubnOk(v)?'<span style="color:#57d9a3">✓ 統編格式正確</span>（正式版會從賦展的工廠資料帶出廠名）':'<span style="color:var(--yel)">統編是 8 位數字，這組看起來不對</span>'):'正式版會從賦展的工廠資料自動帶出統編'};
@@ -297,7 +331,7 @@ $('#facName').oninput=()=>{const v=$('#facName').value.trim();$('#facOk').innerH
 $('#depts').onclick=e=>{const b=e.target.closest('[data-d]');if(!b)return;dept=b.dataset.d;pickMeta=null;$('#txt').value='';$('#txt').readOnly=true;$('#go').disabled=true;drawChips()};
 
 $('#chips').onclick=e=>{const b=e.target.closest('[data-c]');if(!b)return;$('#chips').querySelectorAll('.chip').forEach(x=>x.classList.toggle('on',x===b));$('#warn').classList.remove('on');
- const t=$('#txt');if(b.dataset.c==='o'){pickMeta=null;t.readOnly=false;t.value='';t.placeholder='寫一句就好，50 字內';t.focus();$('#cnt50').textContent='0 / 50'}else{const c=DCH[dept][+b.dataset.c];pickMeta={d:dept,p:c[1]};t.readOnly=true;t.value=c[0];$('#cnt50').textContent=''}
+ const t=$('#txt');if(b.dataset.c==='o'){pickMeta=null;t.readOnly=false;t.value='';t.placeholder='寫一句就好，50 字內';t.focus();$('#cnt50').textContent='0 / 50'}else{const c=DCH[dept][+b.dataset.c];pickMeta={d:dept,p:c[1],i:+b.dataset.c};t.readOnly=true;t.value=c[0];$('#cnt50').textContent=''}
  $('#go').disabled=!t.value.trim()};
 
 $('#txt').oninput=()=>{$('#go').disabled=!$('#txt').value.trim();$('#cnt50').textContent=$('#txt').value.length+' / 50';$('#warn').classList.remove('on')};
@@ -308,17 +342,21 @@ $('#go').onclick=()=>{
  $('#go').disabled=true;$('#tc').classList.add('shake');$('#stamp').classList.add('hit');
  try{localStorage.setItem('xs2_no',no+1);const a=JSON.parse(localStorage.getItem('xs2_mine')||'[]');a.unshift({t,at:Date.now()});localStorage.setItem('xs2_mine',JSON.stringify(a.slice(0,50)))}catch(e){}
  if(SOS.some(w=>raw.includes(w)))$('#sos').classList.add('on');
- const tp=pick(raw);const fv=$('#facName').value.trim();you={t,d:pickMeta?pickMeta.d:(dept||best(raw,DK,'製造')),p:pickMeta?pickMeta.p:best(raw,PK,'生產'),fac:(fsize&&fsize!=='s'&&fv)?fv:null,size:fsize};
- if(you.fac){const n=2+hash(you.fac)%3;$('#facLine').hidden=false;$('#facLine').textContent=`你的工廠：已有 ${n+1} 位同事說過（示意），滿 5 位就能一起聯署。`}else{$('#facLine').hidden=true}
+ const fv=$('#facName').value.trim();you={t,d:pickMeta?pickMeta.d:(dept||best(raw,DK,'製造')),p:pickMeta?pickMeta.p:best(raw,PK,'生產'),fac:(fsize&&fsize!=='s'&&fv)?fv:null,size:fsize,ind:find};
+ const k=you.d+'|'+you.p,sid=pickMeta?you.d+pickMeta.i:'';you.n=C('c:'+k)+1;
+ bumpL('c:'+k);if(sid){bumpL('s:'+sid);meDone[sid]=1;sv('xs_me',meDone)}if(find)bumpL('i:'+find+'|'+k);S.total=(S.total||0)+1;S.today=(S.today||0)+1;
+ send({a:'post',d:you.d,p:you.p,sid,t:pickMeta?'':t,w:you.d==='老闆'?'老闆':'員工',size:fsize||'',fac:you.fac||'',ind:find||''}).then(r=>{if(r.ok){liveText();setTimeout(load,1500)}else if(r.err==='ban'){$('#warn').innerHTML='<b>這句話沒有送出。</b>裡面有不能放的字眼（連結、電話、廣告）。';$('#warn').classList.add('on')}else{$('#warn').innerHTML='雲端暫時連不上，這張工卡先留在你的裝置，等一下再試。';$('#warn').classList.add('on')}});
+ if(you.fac){$('#facLine').hidden=false;$('#facLine').textContent='已記下你的工廠（不公開）。同一家滿 5 位同事說過，就會開放一起聯署。'}else{$('#facLine').hidden=true}
  setTimeout(()=>{
-  $('#tc').classList.add('flip');countUp($('#cnt'),youCount());
-  $('#q').textContent='你不是一個人。';$('#s').textContent='這句話，已經被收進來了。';
-  $('#go').hidden=true;$('#hint').textContent='有同感就按「我也是」';
+  $('#tc').classList.add('flip');countUp($('#cnt'),you.n);
+  $('#cntT').textContent=you.n>=3?'個工廠人，也有一樣的辛酸':'你是最早說出這句辛酸的工廠人之一，這一格剛開始收集';
+  $('#q').textContent='你不是一個人。';$('#s').textContent='這句話，已經收進雲端了。';
+  $('#go').hidden=true;$('#hint').textContent='有同感就按「我也是」，會算進大家的數字';
  },700);
  setTimeout(()=>{
-  $('#wall').innerHTML=tp.o.map(o=>`<div class="mini"><span>${esc(o)}</span><button class="me">我也是</button></div>`).join('');
-  $('#wall').classList.add('on');$('#again').hidden=false;$('#more').hidden=false;
-  $('#wall').querySelectorAll('.me').forEach(b=>b.onclick=()=>{b.classList.toggle('on');b.textContent=b.classList.contains('on')?'我也是 ✓':'我也是'});
+  const L=DCH[you.d]||DCH['製造'];const dd=DCH[you.d]?you.d:'製造';const idx=L.map((c,i)=>i).filter(i=>!(pickMeta&&i===pickMeta.i));idx.sort((a,b)=>(L[b][1]===you.p)-(L[a][1]===you.p));
+  $('#wall').innerHTML='<p class="src" style="text-align:center">同部門的人也常吞下這些話</p>'+idx.slice(0,3).map(i=>meRow(dd,i)).join('');
+  $('#wall').classList.add('on');$('#again').hidden=false;$('#more').hidden=false;bindMe($('#wall'));
  },1700);
 };
 
@@ -327,26 +365,25 @@ const PROCS=['接單','排程','備料','生產','檢驗','出貨','收款'];
 const DK={'業務':['客戶','報價','改單','業務','訂單'],'生管':['排程','插單','計畫','進度','生管','急單','先做'],'採購':['採購','供應商','缺料','到貨'],'倉管':['倉庫','庫存','盤點','找不到','料帳','配件'],'製造':['加班','產線','現場','做不完','產量'],'設備':['機台','報修','維修','保養','故障','壞了'],'品管':['不良','客訴','品質','檢驗','判定','重工'],'人資':['新人','薪水','薪資','考績','請假','離職','獎金','加薪','排班'],'財務':['發票','對帳','帳款','收款','請款'],'老闆':['負責','承擔','扛','擺爛','沒人']};
 const PK={'接單':['客戶','訂單','報價','改單','接單','交期'],'排程':['排程','插單','計畫','先做','開會','急單'],'備料':['缺料','採購','供應商','到貨','齊套'],'生產':['加班','產線','機台','生產','產量','做不完','新人','薪水','薪資','加薪'],'檢驗':['不良','檢驗','品質','客訴','判定'],'出貨':['出貨','包裝','裝櫃'],'收款':['發票','對帳','收款','帳款','請款']};
 const best=(t,K,d)=>{let b=d,n=0;for(const[k,w]of Object.entries(K)){const c=w.filter(x=>t.includes(x)).length;if(c>n){n=c;b=k}}return b};
-const INDS=[['全部製造業',{}],['金屬扣件',{'生管|排程':3,'品管|檢驗':2,'業務|接單':2}],['紡織製鞋',{'製造|生產':3,'生管|排程':2,'人資|生產':2}],['電子組裝',{'採購|備料':3,'品管|檢驗':2,'生管|排程':2}],['食品',{'品管|檢驗':3,'人資|生產':2,'倉管|出貨':2}],['塑膠射出',{'設備|生產':3,'製造|生產':2,'品管|檢驗':1}],['機械設備',{'採購|備料':3,'業務|接單':2,'倉管|出貨':2}]];
-const BASE={'業務|接單':5,'生管|排程':6,'採購|備料':5,'倉管|備料':3,'倉管|出貨':3,'製造|生產':6,'設備|生產':3,'品管|檢驗':5,'製造|檢驗':2,'人資|生產':4,'財務|收款':3,'老闆|排程':3,'老闆|接單':3,'生管|生產':2,'業務|出貨':2,'採購|生產':2};
-const SAY={'接單':['客戶隨口一改，業務就答應了，現場最後才知道。','交期答應得太快，現場只能硬趕。'],'排程':['早上排好的計畫，下午就被插單打亂。','每天開會都在吵誰的單先做。'],'備料':['料晚到三天，線停著等。','帳上有料，倉庫裡就是找不到。'],'生產':['加班變常態，假日也被叫回來。','機台壞了報修，等兩天才有人來。','新人教一週就走，老員工一直補位。'],'檢驗':['不良是上一站造成的，卻算在我們這站。','同一個不良，兩個人判法不一樣。'],'出貨':['出貨前一小時才發現少一箱配件。','裝櫃前一天大家通宵。'],'收款':['出貨單和發票對不上，月底一起加班對帳。']};
-const BOSS={'接單':'不接急單，工廠就沒了。','排程':'我問誰負責，全場安靜。','備料':'為什麼缺料總是最後一刻才知道？','生產':'人就是補不進來，我也很急。','檢驗':'客訴一來，我只想知道誰要負責。','出貨':'交期延誤，賠的是我。','收款':'錢收不回來，薪水要怎麼發？'};
+const INDS=[['全部製造業'],...IND.map(x=>[x])];
 let ind=0,sel=null,you=null;
 const hash=s=>{let x=0;for(const c of s)x=(x*31+c.charCodeAt(0))%9973;return x};
-const val=(d,p)=>{const k=d+'|'+p;const b=BASE[k]||0;const boost=(INDS[ind][1][k]||0)*4;if(!b&&!boost)return (hash(k+ind)%9===0)?1+hash(k)%3:0;return Math.round((b*6+boost*6)*(ind?.55:1)+hash(k+ind)%9)};
+const val=(d,p)=>ind?C('i:'+INDS[ind][0]+'|'+d+'|'+p):C('c:'+d+'|'+p);
 const col=(v,m)=>{if(!v)return'#262829';const r=v/m;return r>.7?'#e0603f':r>.45?'#ea8a43':r>.2?'#d7b445':'#4d4b3a'};
-function drawMx(){const vals={};let m=1;for(const d of DEPTS)for(const p of PROCS){let v=val(d,p);if(you&&you.d===d&&you.p===p)v=ind?v+1:youCount();vals[d+'|'+p]=v;m=Math.max(m,v)}
- if(!sel){sel=you?you.d+'|'+you.p:Object.entries(vals).sort((a,b)=>b[1]-a[1])[0][0]}
- $('#mx').innerHTML='<span></span>'+PROCS.map(p=>`<span class="h">${p}</span>`).join('')+'<span></span><div class="arrow"></div>'+DEPTS.map(d=>`<span class="h">${d}</span>`+PROCS.map(p=>{const k=d+'|'+p,v=vals[k];return `<button class="c ${k===sel?'sel':''} ${you&&you.d+'|'+you.p===k?'you':''}" style="background:${col(v,m)}" data-k="${k}" aria-label="${d} ${p} ${v} 人">${v||''}</button>`}).join('')).join('');
+function drawMx(){const vals={};let m=1;for(const d of DEPTS)for(const p of PROCS){let v=val(d,p);vals[d+'|'+p]=v;m=Math.max(m,v)}
+ if(!sel){const top=Object.entries(vals).sort((a,b)=>b[1]-a[1])[0];sel=you?you.d+'|'+you.p:(top[1]>0?top[0]:'生管|排程')}
+ $('#mx').innerHTML='<span></span>'+PROCS.map(p=>`<span class="h">${p}</span>`).join('')+'<span></span><div class="arrow"></div>'+DEPTS.map(d=>`<span class="h">${d}</span>`+PROCS.map(p=>{const k=d+'|'+p,v=vals[k];return `<button class="c ${k===sel?'sel':''} ${you&&you.d+'|'+you.p===k?'you':''}" style="background:${col(v,m)}" data-k="${k}" aria-label="${d} ${p} ${v>=3?v+' 人':(v?'少於 3 人':'還沒有人')}">${v>=3?v:''}</button>`}).join('')).join('');
  $('#inds').innerHTML=INDS.map((x,i)=>`<button class="${i===ind?'on':''}" data-i="${i}">${x[0]}</button>`).join('');
  drawPanel(vals[sel])}
-function drawPanel(v){const[d,p]=sel.split('|');const isYou=you&&you.d===d&&you.p===p;const own=(DCH[d]||[]).filter(x=>x[1]===p).map(x=>x[0]).filter(x=>!you||x!==you.t);const says=(own.length?own:(SAY[p]||[])).slice(0,3);
- $('#panel').innerHTML=`<div class="sub" style="margin:0">${esc(INDS[ind][0])}</div><h3>${esc(d)} × ${esc(p)}</h3><div><span class="n">${v||0}</span> 人這樣說</div>
+function drawPanel(v){const[d,p]=sel.split('|');const isYou=you&&you.d===d&&you.p===p;const idx=(DCH[d]||[]).map((c,i)=>i).filter(i=>DCH[d][i][1]===p&&!(you&&DCH[d][i][0]===you.t)).slice(0,3);
+ const own=(S.recent||[]).filter(r=>r.d===d&&r.p===p).slice(0,2);
+ $('#panel').innerHTML=`<div class="sub" style="margin:0">${esc(INDS[ind][0])}</div><h3>${esc(d)} × ${esc(p)}</h3><div>${v>=3?`<span class="n">${v}</span> 人這樣說`:`<span class="sub" style="margin:0">${v?'少於 3 人說過，人數先不顯示':'還沒有人說過'}</span>`}</div>
  ${isYou?`<div class="mini" style="border:2px solid var(--rust)"><span>${esc(you.t)}</span><b style="color:var(--rust);font-size:13px">你</b></div>`:''}
- ${says.map(s=>`<div class="mini"><span>${esc(s)}</span><button class="me">我也是</button></div>`).join('')||'<p class="sub">這格還沒有人說。</p>'}
+ ${idx.map(i=>meRow(d,i)).join('')}
+ ${own.map(r=>`<div class="mini"><span>${esc(r.t)}</span><span class="k">有人自己寫的</span></div>`).join('')}
+ ${!idx.length&&!own.length&&!isYou?'<p class="empty">這一站還沒有整理好的句子。回「說出口」選「其他」，自己寫一句。</p>':''}
  <button class="go" id="toBoss" style="font-size:17px;padding:12px 20px">老闆那邊怎麼說 →</button>`;
- $('#toBoss').onclick=showBoss;
- $('#panel').querySelectorAll('.me').forEach(b=>b.onclick=()=>{b.classList.toggle('on');b.textContent=b.classList.contains('on')?'我也是 ✓':'我也是'})}
+ $('#toBoss').onclick=showBoss;bindMe($('#panel'))}
 $('#mx').onclick=e=>{const b=e.target.closest('[data-k]');if(!b)return;sel=b.dataset.k;drawMx()};
 $('#inds').onclick=e=>{const b=e.target.closest('[data-i]');if(!b)return;ind=+b.dataset.i;sel=you?you.d+'|'+you.p:null;drawMx()};
 $('#more').onclick=()=>{sel=null;go(1)};
@@ -354,45 +391,41 @@ $('#back').onclick=()=>{show(0);$('#again').click()};
 
 const BL={'接單':['不接急單，工廠就沒了。','客戶一句話，我要賭整個月的產能。','價錢壓到見骨，我還得笑著接。'],'排程':['我問誰負責，全場安靜。','我也不想插單，可是大客戶我得罪不起。','每個主管都說自己的單最急。'],'備料':['為什麼缺料總是最後一刻才知道？','料備多了怕呆料，備少了怕停線。','供應商不給面子，我也只能等。'],'生產':['人就是補不進來，我也很急。','加班費我付了，大家還是不開心。','我不知道現場到底卡在哪。'],'檢驗':['客訴一來，我只想知道誰要負責。','一張客訴，可能就是一整年的單。','每個人都說不是自己的問題。'],'出貨':['交期延誤，賠的是我。','出貨前一天才跟我說有問題。','客戶的罰款單，只寄給我一個人。'],'收款':['錢收不回來，薪水要怎麼發？','帳對不起來，我連賺賠都不知道。','月底最怕的是現金。']};
 const ROOT={'接單':'業務答應的，和工廠做得到的，沒有<mark>先對齊</mark>。','排程':'插單沒有規則：誰能插、最晚幾點、犧牲哪張，<mark>沒人說得清</mark>。','備料':'上線前沒確認齊套，缺料<mark>到線上才爆</mark>。','生產':'現場的異常沒有路<mark>即時傳上去</mark>，只能靠加班補。','檢驗':'判定標準不一致，責任<mark>回不到源頭</mark>。','出貨':'前面漏掉的，全部<mark>擠到最後一刻</mark>。','收款':'單據對不上，問題<mark>月底才一次爆發</mark>。'};
+function drawReps(){const[d,p]=sel.split('|');const R=(S.rep||[]).filter(r=>r.k===d+'|'+p).slice(-3).reverse();document.querySelector('#reps').innerHTML=R.length?R.map(r=>`<div class="rp">${esc(r.t)}</div>`).join(''):'<p class="empty">這一站還沒有老闆回應。你是老闆的話，回一句給員工看。</p>'}
 function showBoss(){const[d,p]=sel.split('|');const L=BL[p];
  show(2);$('#echo').classList.remove('on');$('#toEcho').hidden=false;
  $('#v3sub').textContent=INDS[ind][0]+'・'+d+' × '+p;$('#v3cell').textContent=p;$('#bq').textContent=L[0];
- $('#bl').innerHTML=L.slice(1).map(s=>`<div class="mini"><span>${esc(s)}</span><button class="me">我懂</button></div>`).join('');
- $('#bl').querySelectorAll('.me').forEach(b=>b.onclick=()=>{b.classList.toggle('on');b.textContent=b.classList.contains('on')?'我懂 ✓':'我懂'});
+ const pi=PROCS.indexOf(p);$('#bl').innerHTML=L.map((s,j)=>j?rowHTML(s,'老闆',p,'B'+pi+j,'我懂'):'').join('');bindMe($('#bl'));$('#repMsg').textContent='';drawReps();
  const mineHere=you&&you.d===d&&you.p===p;
- $('#es').textContent=mineHere?you.t:(SAY[p]||['說了也沒用。'])[0];$('#bs').textContent=L[0];$('#root').innerHTML='其實是同一件事：'+ROOT[p];
+ const fi=(DCH[d]||[]).find(c=>c[1]===p)||Object.values(DCH).flat().find(c=>c[1]===p);$('#es').textContent=mineHere?you.t:(fi?fi[0]:'說了也沒用。');$('#bs').textContent=L[0];$('#root').innerHTML='其實是同一件事：'+ROOT[p];
  scrollTo(0,0)}
 $('#toEcho').onclick=()=>{$('#toEcho').hidden=true;const e=$('#echo');e.classList.remove('on');e.offsetHeight;e.classList.add('on');e.scrollIntoView({behavior:'smooth',block:'center'})};
 $('#v3back').onclick=()=>go(1);
+$('#repGo').onclick=async()=>{const t=$('#repT').value.trim();if(!t){$('#repT').focus();return}if(BAN.some(r=>r.test(t))){$('#repMsg').textContent='這句有不能放的字眼（連結、電話、廣告），改一下再送。';return}const[d,p]=sel.split('|');$('#repGo').disabled=true;$('#repMsg').textContent='送出中…';const r=await send({a:'reply',d,p,t:mask(t)});$('#repGo').disabled=false;if(r.ok){$('#repT').value='';$('#repMsg').textContent='已送出，謝謝你願意回應。';(S.rep=S.rep||[]).push({k:d+'|'+p,t:mask(t)});drawReps();setTimeout(load,1500)}else $('#repMsg').textContent='沒送出去，等一下再試一次。'};
 
 const PROB=[
- {k:'生管|排程',t:'插單打亂排程',v:92,e:1240,s:[['插單截止時間定在下午 2 點，之後的單排到隔天。','夜班老鳥',34],['插單要業務主管簽核，並寫明要犧牲哪一張單。','生管十年',21]]},
- {k:'採購|備料',t:'缺料到最後一刻才知道',v:88,e:860,s:[['上線前 3 天做齊套檢查，缺什麼列給採購追。','倉庫阿明',27]]},
- {k:'業務|接單',t:'客戶改單，現場最後才知道',v:80,e:540,s:[['改單只走一個窗口，每天固定時間公告。','品保小陳',12]]},
- {k:'品管|檢驗',t:'不良責任推來推去',v:74,e:690,s:[['不良品貼上源頭站別標籤，每週公布前三名。','QC 阿芳',18]]},
- {k:'人資|生產',t:'新人留不住，老員工一直補位',v:70,e:1120,s:[['新人第一週配固定師傅，帶滿一個月師傅有獎金。','組長 K',25]]},
- {k:'倉管|出貨',t:'出貨前才發現少配件',v:66,e:410,s:[['出貨前一天用齊套表點檢，缺料亮紅燈。','出貨組',9]]},
- {k:'製造|生產',t:'加班變常態',v:61,e:1530,s:[['每週統計加班原因，前三名原因開會解決。','現場班長',30]]},
- {k:'財務|收款',t:'月底對帳對不上',v:52,e:300,s:[['出貨單和發票用同一個編號，每週對帳一次。','會計 Amy',7]]}
+ {k:'生管|排程',t:'插單打亂排程',w:3},{k:'採購|備料',t:'缺料到最後一刻才知道',w:3},{k:'業務|接單',t:'客戶改單，現場最後才知道',w:2.5},{k:'品管|檢驗',t:'不良責任推來推去',w:2.5},
+ {k:'人資|生產',t:'新人留不住，老員工一直補位',w:2},{k:'倉管|出貨',t:'出貨前才發現少配件',w:2},{k:'製造|生產',t:'加班變常態',w:1.5},{k:'財務|收款',t:'月底對帳對不上',w:1.5}
 ];
-let tab='v',lsel=0,user=null,votes={},extra={};
-try{user=localStorage.getItem('xs5_user');votes=JSON.parse(localStorage.getItem('xs5_votes')||'{}');extra=JSON.parse(localStorage.getItem('xs5_sols')||'{}')}catch(e){}
-const save=()=>{try{localStorage.setItem('xs5_votes',JSON.stringify(votes));localStorage.setItem('xs5_sols',JSON.stringify(extra));user&&localStorage.setItem('xs5_user',user)}catch(e){}};
-const emo=p=>p.e+(you&&you.d+'|'+you.p===p.k?1:0);
-const sols=p=>[...p.s.map((x,i)=>({id:p.k+'#'+i,t:x[0],by:x[1],n:x[2]})),...(extra[p.k]||[])].map(s=>({...s,n:s.n+(votes[s.id]?1:0)})).sort((a,b)=>b.n-a.n);
-const ranked=()=>[...PROB].sort((a,b)=>tab==='v'?b.v-a.v:emo(b)-emo(a));
-function drawLB(){const L=ranked(),m=tab==='v'?L[0].v:emo(L[0]);
- $('#lbhint').textContent=tab==='v'?'效益分＝影響的人數 × 每次造成的損失（停線、加班、重工），解決了省最多。分數為示意。':'情緒分＝按「我也是」的次數，最多人心有戚戚焉。數字為示意。';
- $('#lb').innerHTML=L.map((p,i)=>{const sc=tab==='v'?p.v:emo(p);const mine=you&&you.d+'|'+you.p===p.k;return `<button class="lr ${PROB.indexOf(p)===lsel?'sel':''}" data-i="${PROB.indexOf(p)}"><span class="rk">${i+1}</span><span><b>${esc(p.t)}${mine?'<span class="you">你也說過</span>':''}</b><small>${esc(p.k.replace('|',' × '))}・${sols(p).length} 個解決方案</small><div class="bar" style="width:${sc/m*100}%"></div></span><span class="sc">${sc.toLocaleString()}</span></button>`}).join('');
- $('#who').textContent=user?'✓ '+user:'登入';$('#who').classList.toggle('in',!!user);drawSol()}
-function drawSol(){const p=PROB[lsel],S=sols(p);
- $('#sol').innerHTML=`<h3>${esc(p.t)}</h3><div class="sc2"><div><b>${p.v}</b><span>效益分</span></div><div><b>${emo(p).toLocaleString()}</b><span>我也是</span></div></div>
- <div class="sub" style="margin:0;font-size:14px">大家提的解決方案（票數為示意）</div>
- ${S.map(s=>`<div class="si"><span>${esc(s.t)}<small>${esc(s.by)}</small></span><button class="vote ${votes[s.id]?'on':''}" data-v="${esc(s.id)}">👍 ${s.n}</button></div>`).join('')}
- <textarea id="mysol" maxlength="80" placeholder="${user?'你會怎麼解決？寫一句就好':'登入後就能提供你的解決方案'}"></textarea>
- <button class="go" id="solGo" style="font-size:17px;padding:12px 20px">${user?'送出我的方案':'登入後提供解決方案'}</button>`;
- $('#sol').querySelectorAll('.vote').forEach(b=>b.onclick=()=>{if(!user)return openLogin();const id=b.dataset.v;votes[id]?delete votes[id]:votes[id]=1;save();drawLB()});
- $('#solGo').onclick=()=>{if(!user)return openLogin();const t=$('#mysol').value.trim();if(!t){$('#mysol').focus();return}(extra[p.k]=extra[p.k]||[]).push({id:p.k+'#u'+Date.now(),t:mask(t),by:user,n:0});save();drawLB()}}
+let tab='v',lsel=0,user=null,votes={};
+try{user=localStorage.getItem('xs5_user');votes=JSON.parse(localStorage.getItem('xs6_votes')||'{}')}catch(e){}
+const save=()=>{try{localStorage.setItem('xs6_votes',JSON.stringify(votes));user&&localStorage.setItem('xs5_user',user)}catch(e){}};
+const emo=p=>C('c:'+p.k);
+const ben=p=>Math.round(emo(p)*p.w);
+const sols=p=>(S.sol||[]).filter(s=>s.k===p.k).sort((a,b)=>b.n-a.n);
+const ranked=()=>[...PROB].sort((a,b)=>tab==='v'?ben(b)-ben(a):emo(b)-emo(a));
+function drawLB(){const L=ranked(),m=Math.max(1,tab==='v'?ben(L[0]):emo(L[0]));
+ $('#lbhint').textContent=tab==='v'?'效益分＝說過的人數 × 這類問題平均造成的損失權重（停線、加班、重工）。人數是真實的，權重是我們依工廠經驗估的。':'情緒分＝在這一站打卡和按「我也是」的人數，最多人心有戚戚焉。';
+ $('#lb').innerHTML=L.map((p,i)=>{const sc=tab==='v'?ben(p):emo(p);const mine=you&&you.d+'|'+you.p===p.k;return `<button class="lr ${PROB.indexOf(p)===lsel?'sel':''}" data-i="${PROB.indexOf(p)}"><span class="rk">${i+1}</span><span><b>${esc(p.t)}${mine?'<span class="you">你也說過</span>':''}</b><small>${esc(p.k.replace('|',' × '))}・${sols(p).length} 個解決方案</small><div class="bar" style="width:${sc/m*100}%"></div></span><span class="sc">${sc.toLocaleString()}</span></button>`}).join('');
+ $('#who').textContent=user?'✓ '+user:'取暱稱';$('#who').classList.toggle('in',!!user);drawSol()}
+function drawSol(){const p=PROB[lsel],S2=sols(p);
+ $('#sol').innerHTML=`<h3>${esc(p.t)}</h3><div class="sc2"><div><b>${ben(p)}</b><span>效益分</span></div><div><b>${emo(p).toLocaleString()}</b><span>說過＋我也是</span></div></div>
+ <div class="sub" style="margin:0;font-size:14px">大家提的解決方案</div>
+ ${S2.length?S2.map(s=>`<div class="si"><span>${esc(s.t)}<small>${esc(s.by)}</small></span><button class="vote ${votes[s.id]?'on':''}" data-v="${esc(s.id)}">👍 ${s.n}</button></div>`).join(''):'<p class="empty">還沒有人提方案。你遇過這個問題嗎？寫一句你的做法。</p>'}
+ <textarea id="mysol" maxlength="80" placeholder="${user?'你會怎麼解決？寫一句就好（80 字內）':'取一個暱稱，就能提供你的解決方案'}"></textarea>
+ <button class="go" id="solGo" style="font-size:17px;padding:12px 20px">${user?'送出我的方案':'取暱稱後提供方案'}</button><div class="hint" id="solMsg"></div>`;
+ $('#sol').querySelectorAll('.vote').forEach(b=>b.onclick=()=>{if(!user)return openLogin();const id=b.dataset.v;if(votes[id])return;votes[id]=1;save();const s=(S.sol||[]).find(x=>x.id===id);if(s)s.n++;send({a:'vote',id});drawLB()});
+ $('#solGo').onclick=async()=>{if(!user)return openLogin();const t=$('#mysol').value.trim();if(!t){$('#mysol').focus();return}if(BAN.some(r=>r.test(t))){$('#solMsg').textContent='這句有不能放的字眼（連結、電話、廣告），改一下再送。';return}const[d,pp]=p.k.split('|');$('#solGo').disabled=true;$('#solMsg').textContent='送出中…';const r=await send({a:'sol',d,p:pp,t:mask(t),by:user});if(r.ok){$('#solMsg').textContent='已送出，大家可以開始投票了。';await load();drawLB()}else{$('#solGo').disabled=false;$('#solMsg').textContent='沒送出去，等一下再試一次。'}}}
 function openLogin(){$('#login').classList.add('on');$('#nick').value=user||'';$('#nick').focus()}
 $('#lgX').onclick=()=>$('#login').classList.remove('on');
 $('#lgOK').onclick=()=>{const n=$('#nick').value.trim();if(!n){$('#nick').focus();return}user=n.slice(0,12);save();$('#login').classList.remove('on');drawLB()};
@@ -413,7 +446,7 @@ function go(i){
  if(i===3){const k=PROB.findIndex(p=>p.k===sel);if(k>=0)lsel=k;show(3);drawLB();scrollTo(0,0)}}
 $('#nav').onclick=e=>{const b=e.target.closest('[data-g]');if(b)go(+b.dataset.g)};
 
-const youCount=()=>{const s=ind;ind=0;const v=Math.max(val(you.d,you.p),11)+1;ind=s;return v};
+load();setInterval(load,60000);
 
 $('#again').onclick=()=>{
  no++;$('#no').textContent=pad(no);$('#tc').classList.remove('flip','shake');$('#stamp').classList.remove('hit');
