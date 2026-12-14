@@ -1,7 +1,74 @@
 {
- "note":"辛酸誰人知 每日營運狀態，每日排程讀寫這個檔",
- "order":["生管","採購","品管","倉管","製造","設備","業務","人資","財務","老闆"],
- "articles":[{"d":"2026-12-13","dept":"生管","file":"shengguan.html","title":"生管最常吞下的 8 句話"}],
- "shorts":[{"d":"2026-12-13","dept":"生管","sid":"生管0","topic":"插單打亂排程","url":"https://youtube.com/shorts/7bKs7C1lajU"}],
- "log":[]
+ "note": "辛酸誰人知 每日營運狀態，每日排程讀寫這個檔",
+ "order": [
+  "生管",
+  "採購",
+  "品管",
+  "倉管",
+  "製造",
+  "設備",
+  "業務",
+  "人資",
+  "財務",
+  "老闆"
+ ],
+ "articles": [
+  {
+   "d": "2026-12-13",
+   "dept": "生管",
+   "file": "shengguan.html",
+   "title": "生管最常吞下的 8 句話"
+  },
+  {
+   "d": "2026-12-14",
+   "dept": "採購",
+   "file": "caigou.html",
+   "title": "採購最常吞下的 8 句話"
+  }
+ ],
+ "shorts": [
+  {
+   "d": "2026-12-13",
+   "dept": "生管",
+   "sid": "生管0",
+   "topic": "插單打亂排程",
+   "url": "https://youtube.com/shorts/7bKs7C1lajU"
+  },
+  {
+   "d": "2026-12-14",
+   "dept": "採購",
+   "sid": "採購0",
+   "topic": "缺料才想到採購",
+   "url": "https://youtube.com/shorts/HyA-4xz3xfM",
+   "music": "Coffee Stains"
+  }
+ ],
+ "log": [
+  {
+   "d": "2026-12-14",
+   "total": 0,
+   "today": 0,
+   "top": {
+    "s": [],
+    "c": []
+   },
+   "done": [
+    "Shorts 採購0 已發布＋Coffee Stains",
+    "caigou.html 上線",
+    "articles.html 上線（第 2 篇）",
+    "index 頂部改「各部門 8 句」、打卡下方連結依部門指向文章",
+    "修手機橫向溢出（隱形印章 scale 造成 395px）",
+    "週一：網搜 2 詞未找到本站；Search Console sitemap 無法擷取（今日重新提交）、成效資料處理中"
+   ],
+   "stuck": [
+    "冷啟動 0 打卡：外部社群引流（PTT/Dcard/社團）需創辦人決定，排程不代貼"
+   ],
+   "next": "12/15 Shorts 品管0（無 s: 數據時照 order）；12/17 週四文章 品管 pinguan.html",
+   "fix": [
+    "旁觀者：Shorts 結尾只留一個動作——下一支結尾改成單一動作「留言你的部門」，連結只放說明欄不在畫面喊",
+    "旁觀者：文章第一段改用具體畫面開場（下一篇品管起採用）",
+    "旁觀者建議到 PTT/Dcard 貼文：屬社群發文，留給創辦人"
+   ]
+  }
+ ]
 }
