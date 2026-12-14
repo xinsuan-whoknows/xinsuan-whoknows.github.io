@@ -5,11 +5,17 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>辛酸誰人知｜工廠人匿名說出口的地方</title>
 <meta name="description" content="工廠人的匿名樹洞：選部門、選一句你吞下去的話，喀一聲打卡，看見生管、採購、品管、製造各部門的辛酸矩陣，也聽聽老闆的無奈。不用註冊、不留名。">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 64 64%22%3E%3Crect width=%2264%22 height=%2264%22 rx=%2212%22 fill=%22%23141516%22/%3E%3Crect x=%2214%22 y=%2212%22 width=%2236%22 height=%2240%22 rx=%224%22 fill=%22%23f4efe5%22/%3E%3Ctext x=%2232%22 y=%2242%22 font-size=%2224%22 text-anchor=%22middle%22 fill=%22%23e0603f%22 font-weight=%22900%22%3E辛%3C/text%3E%3C/svg%3E">
 <link rel="canonical" href="https://xinsuan-whoknows.github.io/">
 <meta property="og:title" content="辛酸誰人知｜工廠人匿名說出口的地方">
 <meta property="og:description" content="選一句你吞下去的話，打卡，原來不是只有你。部門×流程辛酸矩陣、老闆的心酸、最值得解決的痛點排行榜。">
 <meta property="og:url" content="https://xinsuan-whoknows.github.io/">
 <meta property="og:type" content="website">
+<meta property="og:image" content="https://xinsuan-whoknows.github.io/og.png">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta property="og:locale" content="zh_TW"><meta property="og:site_name" content="辛酸誰人知">
+
 <meta name="theme-color" content="#141516">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"辛酸誰人知","url":"https://xinsuan-whoknows.github.io/","inLanguage":"zh-Hant-TW","description":"工廠人匿名說出辛酸的網站，依部門與流程整理痛點，並呈現老闆的觀點與解決方案排行榜。"}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -159,7 +165,8 @@ textarea::placeholder{color:#a79e8e}
 .cnt{position:absolute;left:24px;bottom:18px;font:600 12px Inter;color:#8a8274}
 .warn{display:none;width:100%;border:1px solid var(--yel);background:rgba(242,209,75,.1);border-radius:10px;padding:10px 14px;font-size:14px;text-align:left}
 .warn.on{display:block}
-@media (max-width:520px){.chips{grid-template-columns:1fr}}
+@media (max-width:520px){.chips{grid-template-columns:1fr}h1{font-size:clamp(26px,7.4vw,34px)}.depts{-webkit-mask-image:linear-gradient(90deg,#000 85%,transparent)}.swipe{display:block!important}}
+.swipe{display:none;font-size:12.5px;color:var(--mute);margin:-14px 0 0}
 .fac{width:100%;border:1px dashed #4a4c4d;border-radius:12px;padding:12px 14px;text-align:left;display:flex;flex-direction:column;gap:8px}
 .fac b{font-weight:900}
 .sz{display:flex;gap:6px;flex-wrap:wrap}
@@ -208,6 +215,7 @@ footer{padding:14px;font-size:12px;color:#6f6a62;text-align:center}
  </div></div>
 
  <div class="depts" id="depts"></div>
+ <p class="swipe">← 左右滑，還有更多部門</p>
  <div class="chips" id="chips"></div>
  <div class="fac" id="fac">
   <div><b>說說你的工廠</b> <span class="sub" style="font-size:13px">選填，不會公開顯示。行業用來分行業看辛酸；工廠名稱只用來統計同一家有幾個人說過，滿 5 人才能一起聯署。</span></div>
@@ -219,7 +227,7 @@ footer{padding:14px;font-size:12px;color:#6f6a62;text-align:center}
  <div class="sos" id="sos"><b>先停一下，你很重要。</b> 撐不下去的時候，打給有人陪你的專線：安心專線 <b>1925</b>（24 小時）、生命線 <b>1995</b>、張老師 <b>1980</b>。</div>
 
  <button class="go" id="go" disabled>喀！打卡</button>
- <p class="hint" id="hint">自己寫的話限 50 字，人名、工廠名會自動遮掉</p>
+ <p class="hint" id="hint">自己寫的話限 50 字，請不要寫人名和工廠名</p>
  <a href="shengguan.html" style="color:#f2d14b;font-weight:700;font-size:15px">你是生管嗎？看〈生管最常吞下的 8 句話〉和改善方法 →</a>
 
  <div class="wall" id="wall"></div>
@@ -257,12 +265,12 @@ footer{padding:14px;font-size:12px;color:#6f6a62;text-align:center}
  <div class="row2"><button class="ghost" id="v4again">← 再寫一張</button></div>
 </section>
 <div class="modal" id="login" role="dialog" aria-modal="true" aria-labelledby="lgT"><div class="box">
- <h3 id="lgT" style="margin:0;font-weight:900">登入，才能提供解決方案與投票</h3>
+ <h3 id="lgT" style="margin:0;font-weight:900">取一個暱稱，就能提方案和投票</h3>
  <p class="sub" style="margin:0;font-size:14px">取一個暱稱就能提方案和投票。暱稱會顯示在你的方案下面，請不要用真名。同一台裝置每個方案一票。</p>
  <input id="nick" maxlength="12" placeholder="你的暱稱，例如：夜班老鳥">
  <div class="row2" style="justify-content:flex-end"><button class="ghost" id="lgX">取消</button><button class="go" id="lgOK" style="font-size:17px;padding:10px 26px">登入</button></div>
 </div></div>
-<footer>辛酸誰人知 V2・人數、票數、方案、老闆回應都是大家真實送出的；句子選項整理自網路上工廠人的公開心得。・<a href="shengguan.html" style="color:inherit">生管最常吞下的 8 句話</a>・<a href="privacy.html" style="color:inherit">隱私與使用說明</a>・心裡很難受時：安心專線 1925（24 小時）</footer>
+<footer>辛酸誰人知・人數、票數、方案和老闆的回應，都是大家在這裡真的送出的；可以選的句子是我們整理網路上工廠人公開心得寫成的。・<a href="shengguan.html" style="color:inherit">生管最常吞下的 8 句話</a>・<a href="privacy.html" style="color:inherit">隱私與使用說明</a>・心裡很難受時：安心專線 1925（24 小時）</footer>
 
 <script>
 {
@@ -285,7 +293,7 @@ function rowHTML(text,d,p,sid,label){const on=meDone[sid];return `<div class="mi
 const meRow=(d,i)=>rowHTML(DCH[d][i][0],d,DCH[d][i][1],d+i,'我也是');
 function bindMe(root){root.querySelectorAll('[data-me]').forEach(b=>b.onclick=()=>{const sid=b.dataset.me;if(meDone[sid])return;meDone[sid]=1;sv('xs_me',meDone);b.classList.add('on');b.textContent=b.dataset.lb+' ✓';bumpL('c:'+b.dataset.md+'|'+b.dataset.mp);bumpL('s:'+sid);send({a:'me',d:b.dataset.md,p:b.dataset.mp,sid})})}
 const SOS=['想死','不想活','活不下去','自殺','結束生命','撐不下去','輕生'];
-// 示意：依關鍵字配一組「大家也這樣說」與「老闆那邊可能在想」
+// 依關鍵字配一組「大家也這樣說」與「老闆那邊可能在想」
 const TOPIC=[
  {k:['插單','排程','計畫','急單','交期'],n:138,boss:'老闆可能在想：「客戶不等人，不接急單，工廠就沒了。」',o:['早上排好的計畫，下午就全亂了。','每天開會都在吵誰的單先做。','急單一來，前面的單全部往後推。']},
  {k:['缺料','料','採購','供應商'],n:96,boss:'老闆可能在想：「為什麼缺料總是最後一刻才知道？」',o:['料晚到三天，線停著等。','帳上有料，倉庫就是找不到。','缺料停線，最後算我們效率差。']},
@@ -326,7 +334,7 @@ const drawInd=()=>{document.querySelector('#ind2').innerHTML='<span class="sub" 
 document.querySelector('#ind2').onclick=e=>{const b=e.target.closest('[data-n]');if(!b)return;find=find===b.dataset.n?null:b.dataset.n;drawInd()};
 const ubnOk=s=>{if(!/^\d{8}$/.test(s))return false;const w=[1,2,1,2,1,2,4,1];let sum=0;for(let i=0;i<8;i++){const x=+s[i]*w[i];sum+=Math.floor(x/10)+x%10}return sum%5===0||(s[6]==='7'&&(sum+1)%5===0)};
 $('#sz').onclick=e=>{const b=e.target.closest('[data-s]');if(!b)return;fsize=fsize===b.dataset.s?null:b.dataset.s;$('#sz').querySelectorAll('button').forEach(x=>x.classList.toggle('on',x.dataset.s===fsize));$('#facIn').hidden=!fsize||fsize==='s';if(!$('#facIn').hidden)$('#facName').focus()};
-$('#facName').oninput=()=>{const v=$('#facName').value.trim();$('#facOk').innerHTML=!v?'':/^\d+$/.test(v)?(ubnOk(v)?'<span style="color:#57d9a3">✓ 統編格式正確</span>（正式版會從賦展的工廠資料帶出廠名）':'<span style="color:var(--yel)">統編是 8 位數字，這組看起來不對</span>'):'正式版會從賦展的工廠資料自動帶出統編'};
+$('#facName').oninput=()=>{const v=$('#facName').value.trim();$('#facOk').innerHTML=!v?'':/^\d+$/.test(v)?(ubnOk(v)?'<span style="color:#57d9a3">✓ 統編格式正確</span>':'<span style="color:var(--yel)">統編是 8 位數字，這組看起來不對</span>'):'只用來統計，不會公開'};
 
 $('#depts').onclick=e=>{const b=e.target.closest('[data-d]');if(!b)return;dept=b.dataset.d;pickMeta=null;$('#txt').value='';$('#txt').readOnly=true;$('#go').disabled=true;drawChips()};
 
@@ -415,7 +423,7 @@ const ben=p=>Math.round(emo(p)*p.w);
 const sols=p=>(S.sol||[]).filter(s=>s.k===p.k).sort((a,b)=>b.n-a.n);
 const ranked=()=>[...PROB].sort((a,b)=>tab==='v'?ben(b)-ben(a):emo(b)-emo(a));
 function drawLB(){const L=ranked(),m=Math.max(1,tab==='v'?ben(L[0]):emo(L[0]));
- $('#lbhint').textContent=tab==='v'?'效益分＝說過的人數 × 這類問題平均造成的損失權重（停線、加班、重工）。人數是真實的，權重是我們依工廠經驗估的。':'情緒分＝在這一站打卡和按「我也是」的人數，最多人心有戚戚焉。';
+ const allZero=PROB.every(p=>!emo(p));$('#lbhint').textContent=(allZero?'剛開始收集，每一張工卡都會讓排名動起來。':'')+(tab==='v'?'效益分＝說過的人數 × 這類問題平均造成的損失權重（停線、加班、重工）。人數是真實的，權重是我們依工廠經驗估的。':'情緒分＝在這一站打卡和按「我也是」的人數，最多人心有戚戚焉。');
  $('#lb').innerHTML=L.map((p,i)=>{const sc=tab==='v'?ben(p):emo(p);const mine=you&&you.d+'|'+you.p===p.k;return `<button class="lr ${PROB.indexOf(p)===lsel?'sel':''}" data-i="${PROB.indexOf(p)}"><span class="rk">${i+1}</span><span><b>${esc(p.t)}${mine?'<span class="you">你也說過</span>':''}</b><small>${esc(p.k.replace('|',' × '))}・${sols(p).length} 個解決方案</small><div class="bar" style="width:${sc/m*100}%"></div></span><span class="sc">${sc.toLocaleString()}</span></button>`}).join('');
  $('#who').textContent=user?'✓ '+user:'取暱稱';$('#who').classList.toggle('in',!!user);drawSol()}
 function drawSol(){const p=PROB[lsel],S2=sols(p);
@@ -452,7 +460,7 @@ $('#again').onclick=()=>{
  no++;$('#no').textContent=pad(no);$('#tc').classList.remove('flip','shake');$('#stamp').classList.remove('hit');
  $('#txt').readOnly=true;$('#txt').value='';$('#txt').placeholder='從下面選一句最像你的，或選「其他」自己寫。';$('#chips').style.display='';$('#depts').style.display='';$('#fac').style.display='';pickMeta=null;drawChips();$('#warn').classList.remove('on');$('#go').hidden=false;$('#go').disabled=true;$('#wall').classList.remove('on');$('#wall').innerHTML='';
  $('#again').hidden=true;$('#more').hidden=true;$('#sos').classList.remove('on');dots(0);
- $('#q').textContent='今天，你吞下了哪一句話？';$('#s').textContent='不用署名。先選部門，再選一句最像你的。';$('#hint').textContent='自己寫的話限 50 字，人名、工廠名會自動遮掉';$('#txt').focus();
+ $('#q').textContent='今天，你吞下了哪一句話？';$('#s').textContent='不用署名。先選部門，再選一句最像你的。';$('#hint').textContent='自己寫的話限 50 字，請不要寫人名和工廠名';$('#txt').focus();
 };
 }
 </script>
