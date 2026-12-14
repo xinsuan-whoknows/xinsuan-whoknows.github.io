@@ -54,6 +54,7 @@ h1{margin:0;font-weight:900;font-size:clamp(30px,6vw,48px);line-height:1.15}
 .label{display:flex;justify-content:space-between;font:800 12px Inter,"Noto Sans TC";color:#8a8274;letter-spacing:1px}
 textarea{position:relative;flex:1;margin-top:12px;background:transparent;border:0;resize:none;color:#24211c;font:22px/34px "LXGW WenKai TC","Noto Sans TC",serif;outline:none}
 textarea::placeholder{color:#a79e8e}
+html{overflow-x:clip}
 .stamp{position:absolute;right:22px;bottom:16px;font:800 13px Inter;color:var(--rust);border:2px solid var(--rust);border-radius:4px;padding:2px 8px;transform:rotate(-8deg) scale(2.4);opacity:0}
 .stamp.hit{animation:stamp .45s forwards}
 @keyframes stamp{60%{transform:rotate(-8deg) scale(.9);opacity:1}100%{transform:rotate(-8deg) scale(1);opacity:1}}
@@ -191,7 +192,7 @@ footer{padding:14px;font-size:12px;color:#6f6a62;text-align:center}
 </style>
 </head>
 <body>
-<header><div class="brand">辛酸誰人知</div><nav class="nav" id="nav" aria-label="頁面"><button data-g="0" class="on">說出口</button><button data-g="1">看大家</button><button data-g="2">老闆</button><button data-g="3">排行榜</button><a class="art" href="shengguan.html">生管 8 句</a></nav></header>
+<header><div class="brand">辛酸誰人知</div><nav class="nav" id="nav" aria-label="頁面"><button data-g="0" class="on">說出口</button><button data-g="1">看大家</button><button data-g="2">老闆</button><button data-g="3">排行榜</button><a class="art" href="articles.html">各部門 8 句</a></nav></header>
 
 <main>
  <div id="top">
@@ -228,7 +229,7 @@ footer{padding:14px;font-size:12px;color:#6f6a62;text-align:center}
 
  <button class="go" id="go" disabled>喀！打卡</button>
  <p class="hint" id="hint">自己寫的話限 50 字，請不要寫人名和工廠名</p>
- <a href="shengguan.html" style="color:#f2d14b;font-weight:700;font-size:15px">你是生管嗎？看〈生管最常吞下的 8 句話〉和改善方法 →</a>
+ <a id="artlink" href="articles.html" style="color:#f2d14b;font-weight:700;font-size:15px">看各部門最常吞下的 8 句話和改善方法 →</a>
 
  <div class="wall" id="wall"></div>
  <div class="row2"><button class="go" id="more" hidden>看看其他人 →</button><button class="ghost" id="again" hidden>再寫一張</button></div>
@@ -270,7 +271,7 @@ footer{padding:14px;font-size:12px;color:#6f6a62;text-align:center}
  <input id="nick" maxlength="12" placeholder="你的暱稱，例如：夜班老鳥">
  <div class="row2" style="justify-content:flex-end"><button class="ghost" id="lgX">取消</button><button class="go" id="lgOK" style="font-size:17px;padding:10px 26px">登入</button></div>
 </div></div>
-<footer>辛酸誰人知・人數、票數、方案和老闆的回應，都是大家在這裡真的送出的；可以選的句子是我們整理網路上工廠人公開心得寫成的。・<a href="shengguan.html" style="color:inherit">生管最常吞下的 8 句話</a>・<a href="privacy.html" style="color:inherit">隱私與使用說明</a>・心裡很難受時：安心專線 1925（24 小時）</footer>
+<footer>辛酸誰人知・人數、票數、方案和老闆的回應，都是大家在這裡真的送出的；可以選的句子是我們整理網路上工廠人公開心得寫成的。・<a href="articles.html" style="color:inherit">各部門最常吞下的 8 句話</a>・<a href="privacy.html" style="color:inherit">隱私與使用說明</a>・心裡很難受時：安心專線 1925（24 小時）</footer>
 
 <script>
 {
@@ -322,9 +323,11 @@ const DCH={
 '老闆':[['我問誰負責，全場安靜。','排程'],['不接急單，工廠就沒了。','接單'],['人找不到，找到了也留不住。','生產'],['加班費付了，大家還是不開心。','生產'],['客戶的罰款單，只寄給我一個人。','出貨'],['月底最怕的，是現金。','收款'],['我不知道現場到底卡在哪。','生產'],['想交給下一代，沒人想接。','排程']]
 };
 let dept=null,pickMeta=null;
+const ART={'生管':'shengguan.html','採購':'caigou.html'};
 const BAN=[/https?:\/\//i,/www\./i,/\.(com|net|tw|cc|xyz)\b/i,/加\s*(賴|line|LINE)/,/line\s*id/i,/私訊/,/投資|保證獲利|穩賺|借貸|貸款|博弈|娛樂城|代購|日領|兼職日薪|虛擬幣|USDT/i,/0\d{1,2}-?\d{6,8}/];
 const CURSE=/(幹你娘|王八蛋|雞掰|垃圾人)/g;
 function drawChips(){const D=Object.keys(DCH);
+ {const a=document.getElementById('artlink');if(a){const f=dept&&ART[dept];a.href=f||'articles.html';a.textContent=f?`你是${dept}嗎？看〈${dept}最常吞下的 8 句話〉和改善方法 →`:'看各部門最常吞下的 8 句話和改善方法 →'}}
  $('#depts').innerHTML=D.map(d=>`<button class="dp ${d===dept?'on':''}" data-d="${d}">${d==='老闆'?'我是老闆':d}</button>`).join('');
  $('#chips').innerHTML=dept?DCH[dept].map((c,i)=>`<button class="chip" data-c="${i}">${esc(c[0])}</button>`).join('')+'<button class="chip other" data-c="o">其他：我自己寫（50 字內）</button><p class="src">這 8 句整理自網路上工廠人的公開心得；旁邊的人數是大家在這裡真的按過的。</p>':'<p class="sub" style="grid-column:1/-1;margin:6px 0">先點上面你的部門，就會出現大家最常說的 8 句。</p>'}
 drawChips();
