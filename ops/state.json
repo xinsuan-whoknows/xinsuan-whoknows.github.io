@@ -24,6 +24,12 @@
    "dept": "採購",
    "file": "caigou.html",
    "title": "採購最常吞下的 8 句話"
+  },
+  {
+   "d": "2026-12-15",
+   "dept": "品管",
+   "file": "pinguan.html",
+   "title": "品管為什麼總是被罵？品管最常吞下的 8 句話"
   }
  ],
  "shorts": [
@@ -32,7 +38,8 @@
    "dept": "生管",
    "sid": "生管0",
    "topic": "插單打亂排程",
-   "url": "https://youtube.com/shorts/7bKs7C1lajU"
+   "url": "https://youtube.com/shorts/7bKs7C1lajU",
+   "music": "Lofi Mallet"
   },
   {
    "d": "2026-12-14",
@@ -41,6 +48,14 @@
    "topic": "缺料才想到採購",
    "url": "https://youtube.com/shorts/HyA-4xz3xfM",
    "music": "Coffee Stains"
+  },
+  {
+   "d": "2026-12-15",
+   "dept": "品管",
+   "sid": "品管0",
+   "topic": "不良是上一站造成的，客訴卻算我們這站",
+   "url": "https://youtube.com/shorts/FYqy-W3N_gU",
+   "music": "Chill lofi beat"
   }
  ],
  "log": [
@@ -69,6 +84,113 @@
     "旁觀者：文章第一段改用具體畫面開場（下一篇品管起採用）",
     "旁觀者建議到 PTT/Dcard 貼文：屬社群發文，留給創辦人"
    ]
+  },
+  {
+   "d": "2026-12-15",
+   "total": 0,
+   "today": 0,
+   "top": {
+    "s": [],
+    "c": []
+   },
+   "done": [
+    "pinguan.html 上線",
+    "Shorts 品管0 已發布＋Chill lofi beat",
+    "12/13 舊片補 Lofi Mallet",
+    "網站標題列、頁尾、文章補 YouTube 連結",
+    "YouTube 頻道簡介原本空白，已補上網站與文章連結",
+    "手機首頁橫向溢出 395→390、過小的字改成 13px"
+   ],
+   "change": {
+    "what": "首頁標題",
+    "from": "辛酸誰人知｜工廠人匿名說出口的地方",
+    "to": "工廠上班壓力大、被罵沒人懂？匿名說出口｜辛酸誰人知",
+    "base": "Search Console 還沒有曝光數字"
+   },
+   "stuck": [
+    "Search Console 的 sitemap 顯示無法擷取，資料處理中",
+    "YouTube 說明欄的網址目前不能點，Studio 提示要先完成一次性驗證（留給創辦人）",
+    "線上首頁不是手機 App 式版本（沒有底部分頁列），照規定以線上為準、沒有自行改版"
+   ],
+   "next": "12/16 倉管0「帳上有料，倉庫就是找不到」Shorts＋cangguan.html；評估手機部門按鈕換行一次看全",
+   "fix": [
+    "旁觀者：第 0 秒直接點名「品管人」——已採用",
+    "旁觀者：結尾改成留言「我是＿＿」——已採用；置頂留言放網址——未採用，留言不在授權範圍",
+    "旁觀者：手機部門按鈕一眼看全、先顯示淡色 8 句——未採用，今天已改標題，一天只改一件，排明天評估"
+   ]
   }
- ]
+ ],
+ "topics": [
+  "生管0 插單",
+  "採購0 缺料",
+  "品管0 客訴算誰的"
+ ],
+ "metrics": [
+  {
+   "d": "2026-12-15",
+   "site_visits": 1,
+   "site_note": "造訪計數從 12/15 開始有數字，只有當天到 12:10",
+   "cards_total": 0,
+   "cards_today": 0,
+   "top_c": [],
+   "top_s": [],
+   "yt_subs": 1,
+   "yt_videos": 3,
+   "yt_daily": {
+    "2026-12-13": 224
+   },
+   "yt_48h": 319,
+   "yt_views_by_video": {
+    "7bKs7C1lajU": 224,
+    "HyA-4xz3xfM": 95,
+    "FYqy-W3N_gU": 0
+   },
+   "yt_asof": "頻道總覽每日數字截至 2026-12-13；各片即時數字 12/15 中午",
+   "gsc": "成效與索引都還在資料處理中；sitemap 已提交、狀態無法擷取（上次讀取 12/14）"
+  }
+ ],
+ "gate": {
+  "site_7d": [
+   1
+  ],
+  "yt_7d": [
+   224
+  ],
+  "max_single": 224,
+  "passed": false,
+  "note": "門檻：網站與 YT 每天各 1000 連續 7 天，或單片 10000"
+ },
+ "music_used": [
+  {
+   "d": "2026-12-14",
+   "v": "HyA-4xz3xfM",
+   "song": "Coffee Stains",
+   "style": "輕鬆 lo-fi",
+   "views": 95
+  },
+  {
+   "d": "2026-12-15",
+   "v": "FYqy-W3N_gU",
+   "song": "Chill lofi beat",
+   "style": "輕鬆 lo-fi",
+   "views": 0
+  },
+  {
+   "d": "2026-12-15",
+   "v": "7bKs7C1lajU",
+   "song": "Lofi Mallet",
+   "style": "輕鬆 lo-fi（12/13 舊片補加）",
+   "views": 224
+  }
+ ],
+ "music_missing": 0,
+ "queue": [],
+ "run": {
+  "d": "2026-12-15",
+  "slot": "12:00",
+  "ok": true,
+  "article": "https://xinsuan-whoknows.github.io/pinguan.html",
+  "short": "https://youtube.com/shorts/FYqy-W3N_gU",
+  "music": "Chill lofi beat（重開編輯器確認音軌在）"
+ }
 }
