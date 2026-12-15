@@ -8,4 +8,5 @@
 - 經營：賦產科技 Flow Chain Tech（flowchaintech.com）
 - 文章：生管最常吞下的 8 句話（插單、追料、夾心餅乾的根因與改善）: https://xinsuan-whoknows.github.io/shengguan.html
 - 文章：採購最常吞下的 8 句話（缺料、催料、請購規格不清的根因與改善）: https://xinsuan-whoknows.github.io/caigou.html
+- 文章：品管為什麼總是被罵？品管最常吞下的 8 句話（客訴歸屬、擋貨放行、判定標準的根因與改善）: https://xinsuan-whoknows.github.io/pinguan.html
 - 各部門文章目錄: https://xinsuan-whoknows.github.io/articles.html
