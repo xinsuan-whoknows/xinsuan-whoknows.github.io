@@ -17,19 +17,69 @@
    "d": "2026-12-13",
    "dept": "生管",
    "file": "shengguan.html",
-   "title": "生管最常吞下的 8 句話"
+   "title": "生管最常吞下的 8 句話",
+   "url": "https://xinsuan-whoknows.github.io/shengguan.html",
+   "keyword": "生管 插單 排程被打亂",
+   "shorts": [
+    "7bKs7C1lajU"
+   ],
+   "impr": 0,
+   "clicks": 0,
+   "pos": null,
+   "tag": "⚪ 還沒曝光（未滿 7 天）",
+   "gsc_read": "2026-12-16",
+   "gsc_asof": "2026-12-14"
   },
   {
    "d": "2026-12-14",
    "dept": "採購",
    "file": "caigou.html",
-   "title": "採購最常吞下的 8 句話"
+   "title": "採購最常吞下的 8 句話",
+   "url": "https://xinsuan-whoknows.github.io/caigou.html",
+   "keyword": "採購 缺料 催料",
+   "shorts": [
+    "HyA-4xz3xfM"
+   ],
+   "impr": 0,
+   "clicks": 0,
+   "pos": null,
+   "tag": "⚪ 還沒曝光（未滿 7 天）",
+   "gsc_read": "2026-12-16",
+   "gsc_asof": "2026-12-14"
   },
   {
    "d": "2026-12-15",
    "dept": "品管",
    "file": "pinguan.html",
-   "title": "品管為什麼總是被罵？品管最常吞下的 8 句話"
+   "title": "品管為什麼總是被罵？品管最常吞下的 8 句話",
+   "url": "https://xinsuan-whoknows.github.io/pinguan.html",
+   "keyword": "品管為什麼總是被罵",
+   "shorts": [
+    "FYqy-W3N_gU"
+   ],
+   "impr": 0,
+   "clicks": 0,
+   "pos": null,
+   "tag": "⚪ 還沒曝光（未滿 7 天）",
+   "gsc_read": "2026-12-16",
+   "gsc_asof": "2026-12-14"
+  },
+  {
+   "d": "2026-12-16",
+   "dept": "倉管",
+   "file": "cangguan.html",
+   "title": "帳上有料，倉庫卻找不到怎麼辦？倉管最常吞下的 8 句話",
+   "url": "https://xinsuan-whoknows.github.io/cangguan.html",
+   "keyword": "帳上有料 倉庫找不到",
+   "shorts": [
+    "7Qs2cuE8M2M"
+   ],
+   "impr": 0,
+   "clicks": 0,
+   "pos": null,
+   "tag": "⚪ 還沒曝光（未滿 7 天）",
+   "gsc_read": "2026-12-16",
+   "gsc_asof": "2026-12-14"
   }
  ],
  "shorts": [
@@ -39,7 +89,16 @@
    "sid": "生管0",
    "topic": "插單打亂排程",
    "url": "https://youtube.com/shorts/7bKs7C1lajU",
-   "music": "Lofi Mallet"
+   "music": "Lofi Mallet",
+   "id": "7bKs7C1lajU",
+   "style": "單支（V6 之前）",
+   "style_note": "工卡風格",
+   "views_24h": null,
+   "views_7d": null,
+   "views_latest": 224,
+   "views_asof": "2026-12-16 12:08",
+   "stay_pct": 11.0,
+   "avg_watch_pct": null
   },
   {
    "d": "2026-12-14",
@@ -47,7 +106,16 @@
    "sid": "採購0",
    "topic": "缺料才想到採購",
    "url": "https://youtube.com/shorts/HyA-4xz3xfM",
-   "music": "Coffee Stains"
+   "music": "Coffee Stains",
+   "id": "HyA-4xz3xfM",
+   "style": "單支（V6 之前）",
+   "style_note": "工卡風格",
+   "views_24h": null,
+   "views_7d": null,
+   "views_latest": 97,
+   "views_asof": "2026-12-16 12:08",
+   "stay_pct": 10.8,
+   "avg_watch_pct": null
   },
   {
    "d": "2026-12-15",
@@ -55,7 +123,30 @@
    "sid": "品管0",
    "topic": "不良是上一站造成的，客訴卻算我們這站",
    "url": "https://youtube.com/shorts/FYqy-W3N_gU",
-   "music": "Chill lofi beat"
+   "music": "Chill lofi beat",
+   "id": "FYqy-W3N_gU",
+   "style": "單支（V6 之前）",
+   "style_note": "工卡風格",
+   "views_24h": 74,
+   "views_7d": null,
+   "views_latest": 74,
+   "views_asof": "2026-12-16 12:08",
+   "stay_pct": 20.0,
+   "avg_watch_pct": 56
+  },
+  {
+   "d": "2026-12-16",
+   "dept": "倉管",
+   "sid": "倉管0",
+   "topic": "帳上有料，倉庫就是找不到",
+   "id": "7Qs2cuE8M2M",
+   "url": "https://youtube.com/shorts/7Qs2cuE8M2M",
+   "style": "A",
+   "style_note": "問句＋點名開頭「倉管人，這句你吞過嗎？」，深色工卡、蓋章",
+   "music": "Intel",
+   "published": "12:16",
+   "views_24h": null,
+   "views_7d": null
   }
  ],
  "log": [
@@ -118,12 +209,45 @@
     "旁觀者：結尾改成留言「我是＿＿」——已採用；置頂留言放網址——未採用，留言不在授權範圍",
     "旁觀者：手機部門按鈕一眼看全、先顯示淡色 8 句——未採用，今天已改標題，一天只改一件，排明天評估"
    ]
+  },
+  {
+   "d": "2026-12-16",
+   "total": 0,
+   "today": 0,
+   "top": {
+    "s": [],
+    "c": []
+   },
+   "done": [
+    "cangguan.html 上線，文章目錄、首頁連結、sitemap、llms.txt 更新",
+    "Shorts 倉管0 A 已發布＋Intel",
+    "留言 0 則"
+   ],
+   "change": {
+    "what": "影片開頭（同題兩種開頭對照）",
+    "from": "工卡一句話",
+    "to": "A 點名問句＋工卡／B 數字反差＋料架圖",
+    "base": "第一秒滑走 89%、89.2%、80%；觀看 224、97、74"
+   },
+   "stuck": [
+    "Search Console sitemap 仍無法擷取（上次讀取 12/14），索引資料處理中",
+    "YouTube 說明欄網址不能點，要創辦人做一次性驗證",
+    "其他項目的排程同時在切換 YouTube 頻道，上傳前要重新確認頻道"
+   ],
+   "next": "12/17 製造0「加班變常態，假日也常被叫回來」文章＋2 支 Shorts；先看 A／B 留住比例，A 用贏的開頭",
+   "fix": [
+    "前三名：生管插單 224、採購缺料 97、品管客訴 74；開頭點名「品管人」的那支留住 20%，另兩支約 11%，所以今天 A 沿用點名",
+    "旁觀者：蓋章提前到 0.5 秒——已採用，12/17 的影片開始用（今天兩支維持同節奏才比得出開頭）",
+    "旁觀者：結尾改二選一問題——未採用，今天只比開頭，之後單獨測",
+    "旁觀者：首頁第一屏直接放一句真實辛酸＋打卡鈕——屬於版面改動，先列為單機版候選，等創辦人確認"
+   ]
   }
  ],
  "topics": [
   "生管0 插單",
   "採購0 缺料",
-  "品管0 客訴算誰的"
+  "品管0 客訴算誰的",
+  "倉管0 帳上有料找不到"
  ],
  "metrics": [
   {
@@ -147,18 +271,60 @@
    },
    "yt_asof": "頻道總覽每日數字截至 2026-12-13；各片即時數字 12/15 中午",
    "gsc": "成效與索引都還在資料處理中；sitemap 已提交、狀態無法擷取（上次讀取 12/14）"
+  },
+  {
+   "d": "2026-12-16",
+   "site_visits": 0,
+   "site_visits_by_day": {
+    "2026-12-15": 9
+   },
+   "site_note": "12/16 數字讀取時還沒有紀錄；12/15 全天 9 人",
+   "cards_total": 0,
+   "cards_today": 0,
+   "top_c": [],
+   "top_s": [],
+   "yt_subs": 1,
+   "yt_videos": 4,
+   "yt_28d": 383,
+   "yt_total_live": 395,
+   "yt_last_24h": 76,
+   "yt_last_24h_note": "各片即時合計 395，減 12/15 中午的 319",
+   "yt_views_by_video": {
+    "7bKs7C1lajU": 224,
+    "HyA-4xz3xfM": 97,
+    "FYqy-W3N_gU": 74
+   },
+   "yt_stay_pct": {
+    "7bKs7C1lajU": 11.0,
+    "HyA-4xz3xfM": 10.8,
+    "FYqy-W3N_gU": 20.0
+   },
+   "yt_comments": 0,
+   "gsc": {
+    "impr": 0,
+    "clicks": 0,
+    "asof": "2026-12-14",
+    "index": "資料處理中",
+    "sitemap": "無法擷取（上次讀取 12/14）"
+   }
   }
  ],
  "gate": {
   "site_7d": [
-   1
+   9,
+   0
   ],
   "yt_7d": [
    224
   ],
   "max_single": 224,
   "passed": false,
-  "note": "門檻：網站與 YT 每天各 1000 連續 7 天，或單片 10000"
+  "note": "門檻：網站與 YT 每天各 1000 連續 7 天，或單片 10000",
+  "site_7d_days": [
+   "2026-12-15",
+   "2026-12-16（未滿一天）"
+  ],
+  "yt_7d_total": 395
  },
  "music_used": [
   {
@@ -166,14 +332,14 @@
    "v": "HyA-4xz3xfM",
    "song": "Coffee Stains",
    "style": "輕鬆 lo-fi",
-   "views": 95
+   "views": 97
   },
   {
    "d": "2026-12-15",
    "v": "FYqy-W3N_gU",
    "song": "Chill lofi beat",
    "style": "輕鬆 lo-fi",
-   "views": 0
+   "views": 74
   },
   {
    "d": "2026-12-15",
@@ -181,16 +347,71 @@
    "song": "Lofi Mallet",
    "style": "輕鬆 lo-fi（12/13 舊片補加）",
    "views": 224
+  },
+  {
+   "d": "2026-12-16",
+   "v": "7Qs2cuE8M2M",
+   "song": "Intel",
+   "style": "lofi 搜尋結果",
+   "views": 0
   }
  ],
  "music_missing": 0,
- "queue": [],
+ "queue": [
+  {
+   "type": "short",
+   "style": "B",
+   "sid": "倉管0",
+   "note": "數字開頭「帳上 120 個／架上 0 個」＋黃底料架圖，其餘與 A 相同；13:20 後由同一趟發布並加音樂；若 13:45 後這裡還在，22:00 那趟照描述重做發布",
+   "article": "https://xinsuan-whoknows.github.io/cangguan.html"
+  }
+ ],
  "run": {
-  "d": "2026-12-15",
+  "d": "2026-12-16",
   "slot": "12:00",
-  "ok": true,
-  "article": "https://xinsuan-whoknows.github.io/pinguan.html",
-  "short": "https://youtube.com/shorts/FYqy-W3N_gU",
-  "music": "Chill lofi beat（重開編輯器確認音軌在）"
- }
+  "ok": false,
+  "why": "Shorts B 依規則要和 A 隔 1 小時，等待發布中",
+  "article": "https://xinsuan-whoknows.github.io/cangguan.html",
+  "short": "https://youtube.com/shorts/7Qs2cuE8M2M",
+  "music": "Intel（已儲存，處理中）"
+ },
+ "subs": 1,
+ "seo_list": [
+  {
+   "title": "生管最常吞下的 8 句話",
+   "url": "https://xinsuan-whoknows.github.io/shengguan.html",
+   "d": "2026-12-13",
+   "impr": 0,
+   "clicks": 0,
+   "pos": null,
+   "tag": "⚪ 還沒曝光（未滿 7 天）"
+  },
+  {
+   "title": "採購最常吞下的 8 句話",
+   "url": "https://xinsuan-whoknows.github.io/caigou.html",
+   "d": "2026-12-14",
+   "impr": 0,
+   "clicks": 0,
+   "pos": null,
+   "tag": "⚪ 還沒曝光（未滿 7 天）"
+  },
+  {
+   "title": "品管為什麼總是被罵？品管最常吞下的 8 句話",
+   "url": "https://xinsuan-whoknows.github.io/pinguan.html",
+   "d": "2026-12-15",
+   "impr": 0,
+   "clicks": 0,
+   "pos": null,
+   "tag": "⚪ 還沒曝光（未滿 7 天）"
+  },
+  {
+   "title": "帳上有料，倉庫卻找不到怎麼辦？倉管最常吞下的 8 句話",
+   "url": "https://xinsuan-whoknows.github.io/cangguan.html",
+   "d": "2026-12-16",
+   "impr": 0,
+   "clicks": 0,
+   "pos": null,
+   "tag": "⚪ 還沒曝光（未滿 7 天）"
+  }
+ ]
 }
