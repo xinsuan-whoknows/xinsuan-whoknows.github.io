@@ -10,4 +10,5 @@
 - 文章：採購最常吞下的 8 句話（缺料、催料、請購規格不清的根因與改善）: https://xinsuan-whoknows.github.io/caigou.html
 - 文章：品管為什麼總是被罵？品管最常吞下的 8 句話（客訴歸屬、擋貨放行、判定標準的根因與改善）: https://xinsuan-whoknows.github.io/pinguan.html
 - 文章：帳上有料，倉庫卻找不到怎麼辦？倉管最常吞下的 8 句話（庫存不符、發料順序、盤點、先進先出的根因與改善）: https://xinsuan-whoknows.github.io/cangguan.html
+- 文章：假日一直被叫回來加班怎麼辦？製造現場最常吞下的 8 句話（休息日與例假的差別、等料、換線、交班、異常回報的根因與改善）: https://xinsuan-whoknows.github.io/zhizao.html
 - 各部門文章目錄: https://xinsuan-whoknows.github.io/articles.html
