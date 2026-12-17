@@ -1,0 +1,58 @@
+<!DOCTYPE html><html lang="zh-Hant"><meta charset="utf-8"><style>
+*{box-sizing:border-box;margin:0}body{width:720px;height:1280px;overflow:hidden;font-family:"Noto Sans CJK TC";font-weight:900;color:#fff;background:#141516;position:relative}
+.e{position:absolute;left:40px;width:610px;opacity:0;will-change:transform}
+.big{font-size:88px;line-height:1.18;letter-spacing:-1px}.y{color:#ffd21f}.r{color:#e0432a}.k{color:#141516}
+.st{position:absolute;left:0;top:0;width:720px;height:22px;background:repeating-linear-gradient(-45deg,#f2d14b 0 22px,#1b1b1b 22px 44px)}
+.card{background:#f4efe5;color:#24211c;border-radius:14px;padding:34px 34px;box-shadow:10px 10px 0 #000a}
+.lab{font-size:30px;color:#8a8175}.q{font-size:58px;line-height:1.32}
+.stamp{border:9px solid #d8412a;color:#d8412a;border-radius:16px;font-size:60px;padding:6px 26px;width:auto;background:#f4efe5e8}
+.row{display:flex;align-items:center;background:#f4efe5;color:#24211c;border-radius:12px;padding:22px 28px;font-size:46px;justify-content:space-between}
+.row i{font-style:normal;color:#d8412a;font-size:44px}
+.d{display:flex;flex-direction:column-reverse;gap:6px;width:92px}.d b{display:block;height:58px;border-radius:8px;background:#4a6b8a}.d b.h{background:none;border:4px dashed #e0603f;color:#ff9a7d;font-size:25px;text-align:center;line-height:48px}.d s{text-decoration:none;text-align:center;font-size:34px}
+.ask{background:#000;border:5px solid #ffd21f;border-radius:22px;padding:36px 30px;font-size:58px;line-height:1.35}
+.pill{background:#ffd21f;color:#141516;border-radius:20px;padding:24px 28px;font-size:42px;line-height:1.35}
+.ph{background:#101318;border-radius:64px;border:12px solid #2c2f36;color:#fff;text-align:center;height:640px;width:430px;left:130px;padding-top:34px}
+.btn{position:absolute;width:108px;height:108px;border-radius:54px;bottom:34px}
+</style><body><div id="root"></div><script>
+const M=new URLSearchParams(location.search).get('m')||'A';const root=document.getElementById('root');const L=[];
+const cl=(x,a=0,b=1)=>Math.max(a,Math.min(b,x)),eo=x=>1-Math.pow(1-cl(x),3);
+function E(html,cls,top,t0,t1,fx='up',st=''){const d=document.createElement('div');d.className='e '+cls;d.style.cssText='top:'+top+'px;'+st;d.innerHTML=html;root.appendChild(d);L.push({d,t0,t1,fx});return d}
+let bg=()=>{};
+function common(){ // 製造 3.8 秒以後
+ E('平日少掉的時間<br><span class="y">沒有人記</span>','big',110,3.8,7.9);
+ const D=[['一',[0,0,1,0],'等料'],['二',[0,0,0,0]],['三',[0,1,0,0],'等修'],['四',[0,0,0,0]],['五',[0,0,1,0],'插單']];
+ D.forEach((x,i)=>{E(`<div class="d"><s>${x[0]}</s>${x[1].map(h=>`<b class="${h?'h':''}">${h?x[2]:''}</b>`).join('')}</div>`,'',470,4.1+i*.18,7.9,'up',`left:${40+i*100}px;width:92px`)});
+ E(`<div class="d"><s class="y">六</s><b style="background:#e0603f"></b><b style="background:#e0603f"></b><b style="background:#e0603f"></b></div>`,'',532,5.7,7.9,'stamp',`left:546px;width:92px`);
+ E('最後用<span class="r" style="color:#ff7a5c">星期六</span>來補','',850,5.9,7.9,'up','font-size:66px');
+ E('今天先試：<br>停下來就<span class="y">記三格</span>','big',110,7.9,12);
+ [['幾點停','10:20'],['停多久','40 分'],['在等什麼','等料']].forEach((x,i)=>{E(`<span>${x[0]}</span>`,'row',420+i*122,8.3+i*.25,12);E(x[1],'',442+i*122,9.2+i*.5,12,'pop','left:400px;width:222px;text-align:right;color:#d8412a;font-size:46px')});
+ E('週五拿前三名問主管：<br><span class="y">先解決哪一個？</span>','',830,10.7,12,'up','font-size:54px;line-height:1.35');
+ end(12,'#141516');
+}
+function end(t,c){E('你是哪個部門？<br>留言<span class="y">「我是＿＿」</span>','ask',300,t,99,'pop','color:#fff');E('匿名說出口<br>點頭像，首頁有連結','pill',600,t+.5,99,'up',M=='C'?'background:#141516;color:#ffd21f':'')}
+if(M=='A'){E('','st',0,0,99,'none','left:0;width:720px');
+ E('製造人，<br><span class="y">假日又被<br>叫回來？</span>','big',100,0,3.8,'none','font-size:112px');
+ E('<div class="lab">工卡　部門：製造</div><div class="q">「加班變常態，<br>假日也常被<br>叫回來。」</div>','card',560,0,3.8,'none');
+ E('這句你吞過嗎？','stamp',850,.5,3.8,'stamp','left:170px');common()}
+if(M=='B'){const b=E('','',0,0,3.8,'none','left:0;width:720px;height:1280px;background:#e9e4d8');
+ E('放假，<br><span class="r">手機又響了。</span>','big k',90,0,3.8,'none','font-size:100px');
+ E('<div style="font-size:34px;color:#aab">星期六・來電中</div><div style="font-size:112px;line-height:1.15;font-weight:500">07:12</div><div style="width:150px;height:150px;border-radius:75px;background:#4a6b8a;margin:12px auto 8px;font-size:72px;line-height:146px">主</div><div style="font-size:54px">現場主管</div><div class="btn" style="left:60px;background:#e0432a"></div><div class="btn" style="right:60px;background:#37b24d"></div>','ph',350,0,3.8,'shake');
+ E('「今天能來一下嗎？」','',1010,1.1,3.8,'pop','background:#ffd21f;color:#141516;font-size:56px;border-radius:18px;padding:18px 24px;text-align:center');
+ E('','st',0,3.8,99,'none','left:0;width:720px');common()}
+if(M=='C'){document.body.style.background='#f3c21c';
+ E('帳上<br>120 個','big k',90,0,4.2,'none','font-size:118px');E('架上<br>0 個','big r',380,.0,4.2,'none','font-size:118px;color:#c8281a');
+ for(let i=0;i<6;i++){const q=i==4;E(q?'？':'<span style="display:block;height:60px;background:#b98a4e;border-radius:6px"></span>','',700+(i/3|0)*150,0,4.2,'none',`left:${40+(i%3)*204}px;width:198px;height:142px;border:10px solid #2457a6;padding:${q?0:'52px 20px 0'};background:#fff3;color:#c8281a;font-size:90px;line-height:118px;text-align:center`)}
+ E('「不是還有嗎？」','',1015,1,2.5,'pop','background:#141516;font-size:50px;border-radius:16px;padding:12px 20px;width:auto');
+ E('找三趟，就是沒有。','',1015,2.5,4.2,'pop','background:#141516;color:#ffd21f;font-size:50px;border-radius:16px;padding:12px 20px;width:auto');
+ E('料被拿走那一刻，<br><span style="color:#c8281a">帳沒有動。</span>','big k',110,4.2,7.9,'up','font-size:72px');
+ E('<div class="lab">系統庫存</div><div style="font-size:150px;line-height:1.1">120</div>','card',420,4.5,7.9);
+ E('箱','',760,4.7,7.9,'fly','width:170px;height:170px;background:#c8281a;border-radius:12px;font-size:80px;line-height:160px;text-align:center');
+ E('先別<br>全倉盤點','big k',90,7.9,12.3,'up','font-size:104px');E('只挑 <b style="color:#c8281a">10 項</b>最常不見的料','k',360,8.4,12.3,'up','font-size:50px');
+ E('<div class="lab">移動卡</div>','card',450,8.9,12.3,'up','height:430px');
+ ['誰拿走','拿多少','放去哪','幾點'].forEach((x,i)=>E('✓ '.replace('✓ ','')+x,'k',530+i*80,9.3+i*.45,12.3,'pop','left:80px;width:520px;font-size:52px;border-bottom:4px solid #cbbfa8'));
+ E('只寫這四格','k',900,10.9,12.3,'up','font-size:60px');end(12.3)}
+window.setT=t=>{for(const{d,t0,t1,fx}of L){const on=t>=t0&&t<t1,u=t-t0;d.style.opacity=on?(fx=='none'||fx=='shake'?1:cl(u/.15)):0;let f='';
+ if(fx=='up')f=`translateY(${(1-eo(u/.3))*50}px)`;if(fx=='pop')f=`scale(${.7+.3*eo(u/.2)})`;if(fx=='stamp')f=`rotate(-7deg) scale(${1+1.2*(1-eo(u/.18))})`;
+ if(fx=='shake')f=`rotate(${u<1.1||(u>2&&u<3)?Math.sin(u*55)*1.6:0}deg)`;if(fx=='fly'&&on)f=`translate(${eo((u-.6)/1.6)*620}px,${-eo((u-.6)/1.6)*90}px) rotate(${cl((u-.6)/1.6)*25}deg)`;
+ if(fx=='stamp'&&d.querySelector('.d'))f=f.replace('rotate(-7deg)','');d.style.transform=f}};setT(0);
+</script></body></html>

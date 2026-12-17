@@ -28,7 +28,7 @@
    "pos": null,
    "tag": "⚪ 還沒曝光（Google 尚未認識這個網址，12/17 已要求建立索引）",
    "gsc_read": "2026-12-17",
-   "gsc_asof": "2026-12-14",
+   "gsc_asof": "2026-12-15",
    "index_requested": "2026-12-17"
   },
   {
@@ -46,7 +46,7 @@
    "pos": null,
    "tag": "⚪ 還沒曝光（Google 尚未認識這個網址，12/17 已要求建立索引）",
    "gsc_read": "2026-12-17",
-   "gsc_asof": "2026-12-14",
+   "gsc_asof": "2026-12-15",
    "index_requested": "2026-12-17"
   },
   {
@@ -64,7 +64,7 @@
    "pos": null,
    "tag": "⚪ 還沒曝光（Google 尚未認識這個網址，12/17 已要求建立索引）",
    "gsc_read": "2026-12-17",
-   "gsc_asof": "2026-12-14",
+   "gsc_asof": "2026-12-15",
    "index_requested": "2026-12-17"
   },
   {
@@ -75,14 +75,33 @@
    "url": "https://xinsuan-whoknows.github.io/cangguan.html",
    "keyword": "帳上有料 倉庫找不到",
    "shorts": [
-    "7Qs2cuE8M2M"
+    "7Qs2cuE8M2M",
+    "eknI9GhF97k"
    ],
    "impr": 0,
    "clicks": 0,
    "pos": null,
    "tag": "⚪ 還沒曝光（未滿 7 天）",
    "gsc_read": "2026-12-17",
-   "gsc_asof": "2026-12-14"
+   "gsc_asof": "2026-12-15"
+  },
+  {
+   "d": "2026-12-17",
+   "dept": "製造",
+   "file": "zhizao.html",
+   "title": "假日一直被叫回來加班怎麼辦？製造現場最常吞下的 8 句話",
+   "url": "https://xinsuan-whoknows.github.io/zhizao.html",
+   "keyword": "假日被叫回來加班 可以拒絕嗎",
+   "shorts": [
+    "YLH0_l2xhsc",
+    "8qrRul1P5dI"
+   ],
+   "impr": 0,
+   "clicks": 0,
+   "pos": null,
+   "tag": "⚪ 還沒曝光（12/17 發布；要求建立索引被擋：當日配額已滿，12/18 再送）",
+   "gsc_read": "2026-12-17",
+   "gsc_asof": "2026-12-15"
   }
  ],
  "shorts": [
@@ -101,7 +120,8 @@
    "views_latest": 224,
    "views_asof": "2026-12-17 09:11",
    "stay_pct": 11.0,
-   "avg_watch_pct": null
+   "avg_watch_pct": null,
+   "views_list_1205": 224
   },
   {
    "d": "2026-12-14",
@@ -118,7 +138,8 @@
    "views_latest": 97,
    "views_asof": "2026-12-17 09:11",
    "stay_pct": 10.8,
-   "avg_watch_pct": null
+   "avg_watch_pct": null,
+   "views_list_1205": 95
   },
   {
    "d": "2026-12-15",
@@ -135,7 +156,8 @@
    "views_latest": 75,
    "views_asof": "2026-12-17 09:11",
    "stay_pct": 20.0,
-   "avg_watch_pct": 56
+   "avg_watch_pct": 56,
+   "views_list_1205": 74
   },
   {
    "d": "2026-12-16",
@@ -148,13 +170,59 @@
    "style_note": "問句＋點名開頭「倉管人，這句你吞過嗎？」，深色工卡、蓋章",
    "music": "Intel",
    "published": "12:16",
-   "views_24h": null,
+   "views_24h": 50,
    "views_7d": null,
    "music_check": "13:24 重開編輯器，音軌整支都在",
    "views_latest": 51,
    "views_asof": "2026-12-17 09:11",
    "avg_watch_pct": 68,
-   "views_note": "發布後 20 小時 55 分，還不到 24 小時"
+   "views_note": "12/17 12:05 讀，發布後約 23 小時 50 分；Studio 各頁數字差 1–7 次",
+   "views_list_1205": 50
+  },
+  {
+   "d": "2026-12-17",
+   "dept": "製造",
+   "sid": "製造0",
+   "topic": "假日又被叫回來加班",
+   "id": "YLH0_l2xhsc",
+   "url": "https://youtube.com/shorts/YLH0_l2xhsc",
+   "style": "A",
+   "style_note": "點名問句＋深色工卡，蓋章提前到 0.5 秒；搜尋問句標題",
+   "music": "Café e Leitura",
+   "published": "12:18",
+   "views_24h": null,
+   "views_7d": null,
+   "music_check": "重開編輯器音軌在，但這首前約 8 秒幾乎無聲，之後不要再用"
+  },
+  {
+   "d": "2026-12-17",
+   "dept": "製造",
+   "sid": "製造0",
+   "topic": "假日又被叫回來加班",
+   "id": "8qrRul1P5dI",
+   "url": "https://youtube.com/shorts/8qrRul1P5dI",
+   "style": "B",
+   "style_note": "只換前 3.8 秒：淺色底＋手機來電「星期六 07:12 現場主管」；情境句標題",
+   "music": "Sunday Rain",
+   "published": "已排定 20:00 自動公開",
+   "views_24h": null,
+   "views_7d": null,
+   "music_check": "重開編輯器，音軌整支都在"
+  },
+  {
+   "d": "2026-12-17",
+   "dept": "倉管",
+   "sid": "倉管0",
+   "topic": "帳上有料，倉庫就是找不到",
+   "id": "eknI9GhF97k",
+   "url": "https://youtube.com/shorts/eknI9GhF97k",
+   "style": "B",
+   "style_note": "12/16 的 B 補發：數字反差＋黃底料架圖",
+   "music": "Decisions",
+   "published": "已排定 16:00 自動公開",
+   "views_24h": null,
+   "views_7d": null,
+   "music_check": "重開編輯器，音軌在、處理中"
   }
  ],
  "log": [
@@ -254,13 +322,51 @@
     "影片對照：倉管 A 51 次（20 小時 55 分，平均看 68%），B 還沒發，分不出輸贏",
     "這趟沒有新內容上線，沒有派旁觀者"
    ]
+  },
+  {
+   "d": "2026-12-17",
+   "total": 0,
+   "today": 0,
+   "top": {
+    "s": [],
+    "c": []
+   },
+   "done": [
+    "zhizao.html 上線，文章目錄、首頁部門連結、sitemap、llms.txt 更新",
+    "Shorts 製造 A 已發布（12:18）＋音樂",
+    "Shorts 製造 B 已上傳＋音樂，排定 20:00",
+    "補上 12/16 欠的倉管 B＋音樂，排定 16:00",
+    "影片範本放進 ops，下一趟可直接改",
+    "留言 0 則（篩選：未回覆）"
+   ],
+   "change": {
+    "what": "影片開頭（同題兩種開頭）＋標題改用搜尋問句",
+    "from": "工卡一句話、蓋章較晚",
+    "to": "A 點名問句、0.5 秒蓋章／B 手機來電情境",
+    "base": "續看 13.4%；前三名 224、95、74"
+   },
+   "stuck": [
+    "Search Console 要求建立索引：當日配額已滿（同帳號其他項目也在用），12/18 再送",
+    "sitemap 仍無法擷取（上次讀取 12/14）",
+    "其他排程同時切換 YouTube 頻道，內建瀏覽器確認音軌途中被切走，改用自己的 Chrome 分頁完成"
+   ],
+   "next": "12/18 設備0「機台壞了報修，等兩天才有人來」文章＋2 支 Shorts；比製造 A／B 與倉管 A／B；要求建立索引",
+   "fix": [
+    "前三名：生管插單 224、採購缺料 95、品管客訴 74；點名開頭留住率最高，A 沿用",
+    "影片對照：倉管 A 50 次（約 24 小時），B 今天 16:00 才公開，還分不出",
+    "今天連傳 3 支都沒被擋，前一天的上傳上限要等滿約 24 小時才解除",
+    "旁觀者：文章開頭給三格範本——已採用",
+    "旁觀者：蓋章問句提前、和來電開頭對照——已採用（今天 A／B）",
+    "旁觀者：首頁第一屏直接列 8 句——未採用，屬版面大改，列為單機版候選等創辦人確認"
+   ]
   }
  ],
  "topics": [
   "生管0 插單",
   "採購0 缺料",
   "品管0 客訴算誰的",
-  "倉管0 帳上有料找不到"
+  "倉管0 帳上有料找不到",
+  "製造0 假日被叫回來"
  ],
  "metrics": [
   {
@@ -329,12 +435,52 @@
    },
    "yt_total_0917": 447,
    "yt_0917_note": "12/17 09:11 讀取；Studio 最近 48 小時 128 次"
+  },
+  {
+   "d": "2026-12-17",
+   "site_visits": 9,
+   "site_visits_by_day": {
+    "2026-12-15": 9,
+    "2026-12-16": 3,
+    "2026-12-17": 9
+   },
+   "site_note": "12/17 只到 12:04",
+   "cards_total": 0,
+   "cards_today": 0,
+   "top_c": [],
+   "top_s": [],
+   "yt_subs": 1,
+   "yt_videos": 5,
+   "yt_28d": 439,
+   "yt_28d_asof": "2026-12-15",
+   "yt_total_live": 443,
+   "yt_views_by_video": {
+    "7bKs7C1lajU": 224,
+    "HyA-4xz3xfM": 95,
+    "FYqy-W3N_gU": 74,
+    "7Qs2cuE8M2M": 50
+   },
+   "yt_stay_pct_channel": 13.4,
+   "yt_traffic": {
+    "Shorts 推薦": 98.2,
+    "頻道頁面": 0.7,
+    "YouTube 搜尋": 0.7
+   },
+   "yt_comments": 0,
+   "gsc": {
+    "impr": 0,
+    "clicks": 0,
+    "asof": "2026-12-15",
+    "index": "製造篇未被認識，要求建立索引時當日配額已滿",
+    "sitemap": "無法擷取（上次讀取 12/14）"
+   }
   }
  ],
  "gate": {
   "site_7d": [
    9,
-   3
+   3,
+   9
   ],
   "yt_7d": [
    224
@@ -344,9 +490,11 @@
   "note": "門檻：網站與 YT 每天各 1000 連續 7 天，或單片 10000",
   "site_7d_days": [
    "2026-12-15",
-   "2026-12-16"
+   "2026-12-16",
+   "2026-12-17"
   ],
-  "yt_7d_total": 447
+  "yt_7d_total": 443,
+  "site_note": "12/17 只到中午"
  },
  "music_used": [
   {
@@ -376,29 +524,50 @@
    "song": "Intel",
    "style": "lofi 搜尋結果",
    "views": 0
+  },
+  {
+   "d": "2026-12-17",
+   "v": "YLH0_l2xhsc",
+   "song": "Café e Leitura",
+   "style": "lofi 搜尋結果",
+   "views": 0
+  },
+  {
+   "d": "2026-12-17",
+   "v": "8qrRul1P5dI",
+   "song": "Sunday Rain",
+   "style": "lofi 搜尋結果",
+   "views": 0
+  },
+  {
+   "d": "2026-12-17",
+   "v": "eknI9GhF97k",
+   "song": "Decisions",
+   "style": "lofi 搜尋結果",
+   "views": 0
   }
  ],
  "music_missing": 0,
  "queue": [
   {
-   "type": "short",
-   "style": "B",
-   "sid": "倉管0",
-   "blocked": "12/16 13:22 與 12/17 09:13 兩次都顯示「已達每日上傳數量上限」，沒有發布、沒有草稿；上一支是 12/16 12:16 發布，等滿 24 小時再傳，或等創辦人做一次性驗證",
-   "title": "帳上 120 個，架上 0 個。料到底去哪了？ #倉管 #庫存 #shorts",
-   "article": "https://xinsuan-whoknows.github.io/cangguan.html",
-   "remake": "15 秒、黃底 #f3c21c 黑字：0–4 秒大字（右邊留至少 40px）「帳上 120 個」「架上 0 個」（紅）＋藍色料架一格空著打問號，1 秒「不是還有嗎？」，2.5 秒「找三趟，就是沒有。」；4.2 秒「料被拿走那一刻，帳沒有動。」＋系統庫存 120、紅箱子飛走；7.9 秒「先別全倉盤點」→ 10 項料 → 移動卡 → 誰拿走／拿多少／放去哪／幾點；12.3 秒「你是哪個部門？留言「我是＿＿」」＋「匿名說出口 點頭像，首頁有連結」；移動卡下方字幕「只寫這四格」",
-   "note": "發布前先確認頻道上沒有這支；發布後加一首 7 天內沒用過的 lofi；影片檔已傳給創辦人"
+   "type": "verify",
+   "what": "確認 eknI9GhF97k（16:00）與 8qrRul1P5dI（20:00）已自動公開；兩支都公開就把 run.ok 改 true，不用再做新影片。沒公開就到 Studio 改成公開"
+  },
+  {
+   "type": "index",
+   "url": "https://xinsuan-whoknows.github.io/zhizao.html",
+   "what": "12/18 到 Search Console 網址審查要求建立索引；同時查 cangguan.html"
   }
  ],
  "run": {
-  "d": "2026-12-16",
-  "slot": "22:00（12/17 09:10 補跑）",
+  "d": "2026-12-17",
+  "slot": "12:00",
   "ok": false,
-  "why": "缺 Shorts B：YouTube 仍顯示已達每日上傳數量上限",
-  "article": "https://xinsuan-whoknows.github.io/cangguan.html",
-  "short": "https://youtube.com/shorts/7Qs2cuE8M2M",
-  "music": "Intel（重開編輯器確認音軌在）"
+  "why": "文章與 Shorts A 已上線加音樂；Shorts B 已上傳加音樂、排定 20:00 公開，公開後才算成功",
+  "article": "https://xinsuan-whoknows.github.io/zhizao.html",
+  "short": "https://youtube.com/shorts/YLH0_l2xhsc",
+  "short_b": "https://youtube.com/shorts/8qrRul1P5dI",
+  "music": "Café e Leitura／Sunday Rain／Decisions"
  },
  "subs": 1,
  "seo_list": [
@@ -437,6 +606,16 @@
    "clicks": 0,
    "pos": null,
    "tag": "⚪ 還沒曝光（未滿 7 天）"
+  },
+  {
+   "title": "假日一直被叫回來加班怎麼辦？製造現場最常吞下的 8 句話",
+   "url": "https://xinsuan-whoknows.github.io/zhizao.html",
+   "d": "2026-12-17",
+   "impr": 0,
+   "clicks": 0,
+   "pos": null,
+   "tag": "⚪ 還沒曝光（12/17 發布；要求建立索引被擋：當日配額已滿，12/18 再送）"
   }
- ]
+ ],
+ "video_template": "ops/shorts_template.html＋ops/shorts_render.js：node shorts_render.js <A|B|C> 15 輸出.mp4；改 HTML 裡的字就能做下一支"
 }
