@@ -23,12 +23,12 @@
    "shorts": [
     "7bKs7C1lajU"
    ],
-   "impr": 0,
+   "impr": 1,
    "clicks": 0,
-   "pos": null,
-   "tag": "⚪ 還沒曝光（Google 尚未認識這個網址，12/17 已要求建立索引）",
-   "gsc_read": "2026-12-17",
-   "gsc_asof": "2026-12-15",
+   "pos": 9,
+   "tag": "🟡 有曝光沒點擊（曝光 1、排名 9，資料到 12/16）",
+   "gsc_read": "2026-12-18",
+   "gsc_asof": "2026-12-16",
    "index_requested": "2026-12-17"
   },
   {
@@ -45,8 +45,8 @@
    "clicks": 0,
    "pos": null,
    "tag": "⚪ 還沒曝光（Google 尚未認識這個網址，12/17 已要求建立索引）",
-   "gsc_read": "2026-12-17",
-   "gsc_asof": "2026-12-15",
+   "gsc_read": "2026-12-18",
+   "gsc_asof": "2026-12-16",
    "index_requested": "2026-12-17"
   },
   {
@@ -63,8 +63,8 @@
    "clicks": 0,
    "pos": null,
    "tag": "⚪ 還沒曝光（Google 尚未認識這個網址，12/17 已要求建立索引）",
-   "gsc_read": "2026-12-17",
-   "gsc_asof": "2026-12-15",
+   "gsc_read": "2026-12-18",
+   "gsc_asof": "2026-12-16",
    "index_requested": "2026-12-17"
   },
   {
@@ -81,9 +81,10 @@
    "impr": 0,
    "clicks": 0,
    "pos": null,
-   "tag": "⚪ 還沒曝光（未滿 7 天）",
-   "gsc_read": "2026-12-17",
-   "gsc_asof": "2026-12-15"
+   "tag": "⚪ 還沒曝光（第 3 天，12/18 已要求建立索引）",
+   "gsc_read": "2026-12-18",
+   "gsc_asof": "2026-12-16",
+   "index_requested": "2026-12-18"
   },
   {
    "d": "2026-12-17",
@@ -99,9 +100,50 @@
    "impr": 0,
    "clicks": 0,
    "pos": null,
-   "tag": "⚪ 還沒曝光（12/17 發布；要求建立索引被擋：當日配額已滿，12/18 再送）",
-   "gsc_read": "2026-12-17",
-   "gsc_asof": "2026-12-15"
+   "tag": "⚪ 還沒曝光（12/18 已要求建立索引）",
+   "gsc_read": "2026-12-18",
+   "gsc_asof": "2026-12-16",
+   "index_requested": "2026-12-18"
+  },
+  {
+   "d": "2026-12-18",
+   "dept": "設備",
+   "file": "shebei.html",
+   "title": "機台壞了報修，為什麼等兩天才有人來？設備人最常吞下的 8 句話",
+   "url": "https://xinsuan-whoknows.github.io/shebei.html",
+   "keyword": "機台壞了 報修 等很久／設備報修 等待時間",
+   "shorts": [],
+   "impr": 0,
+   "clicks": 0,
+   "pos": null,
+   "tag": "⚪ 還沒曝光（12/18 發布）",
+   "gsc_read": "2026-12-18",
+   "gsc_asof": "2026-12-16",
+   "debate": {
+    "d": "2026-12-18",
+    "ais": [
+     "ChatGPT",
+     "Gemini"
+    ],
+    "missing": "Grok：x.com 免費額度已用完",
+    "rounds": 2,
+    "idea": "報修單上的「修了 2 小時」可能不含前面等的兩天；拆成報修、有人接、開始修、修好四個時間＋在等什麼",
+    "killed": [
+     "ChatGPT：只考核「多久有人接」——和決選版同方向，併入",
+     "Gemini：人力缺口＋備品斷鏈讓 MTTR 粉飾太平——台灣缺工數字只有二手來源、因果無證據，淘汰"
+    ],
+    "score": {
+     "原創": "ChatGPT 8／Gemini 5",
+     "可查證": "9／7",
+     "有人搜": "9／8",
+     "能追蹤": "9／6"
+    },
+    "fixes_adopted": [
+     "「常常」改「通常」並標明試算為假設情境",
+     "西門子數字註明只適用大企業",
+     "加一格「在等什麼」"
+    ]
+   }
   }
  ],
  "shorts": [
@@ -359,6 +401,37 @@
     "旁觀者：蓋章問句提前、和來電開頭對照——已採用（今天 A／B）",
     "旁觀者：首頁第一屏直接列 8 句——未採用，屬版面大改，列為單機版候選等創辦人確認"
    ]
+  },
+  {
+   "d": "2026-12-18",
+   "total": 0,
+   "today": 0,
+   "top": {
+    "s": [],
+    "c": []
+   },
+   "done": [
+    "shebei.html 上線（先辯論：ChatGPT、Gemini 2 輪；Grok 免費額度用完），文章目錄、首頁設備連結、sitemap、llms.txt 更新",
+    "Search Console：製造、倉管兩篇已要求建立索引",
+    "sitemap 重新提交（仍顯示無法擷取）",
+    "queue 的影片確認項目依 12/17 新範圍取消（YT 停更）"
+   ],
+   "change": {
+    "what": "sitemap 重新提交＋兩篇要求建立索引",
+    "from": "sitemap 無法擷取、探索 0 頁；28 天曝光 1",
+    "to": "12/18 重新提交",
+    "base": "曝光 1、點擊 0（資料到 12/16）"
+   },
+   "stuck": [
+    "sitemap 重新提交後仍顯示無法擷取（GitHub Pages 新站常見，等 Google 重讀）",
+    "Grok 免費額度用完，辯論只有兩家"
+   ],
+   "next": "12/19 業務「客戶改單」文章；看 sitemap 是否轉成功；生管文章 🟡 改描述評估",
+   "fix": [
+    "旁觀者：sitemap 優先、從生管文加內部連結到新文——sitemap 已重提；內部連結未採用（一天只改一件），列為明天候選",
+    "旁觀者：meta description 補「設備報修 等待時間」——已採用",
+    "旁觀者：試算器下面直接接打卡——已採用（加了按鈕）"
+   ]
   }
  ],
  "topics": [
@@ -474,27 +547,36 @@
     "index": "製造篇未被認識，要求建立索引時當日配額已滿",
     "sitemap": "無法擷取（上次讀取 12/14）"
    }
+  },
+  {
+   "d": "2026-12-18",
+   "site_visits_12_17": 14,
+   "site_12_18_noon": 1,
+   "cards_total": 0,
+   "cards_today": 0,
+   "gsc": {
+    "asof": "2026-12-16",
+    "impr_28d": 1,
+    "clicks_28d": 0
+   },
+   "yt": "停更"
   }
  ],
  "gate": {
   "site_7d": [
    9,
    3,
-   9
+   14
   ],
-  "yt_7d": [
-   224
-  ],
-  "max_single": 224,
-  "passed": false,
-  "note": "門檻：網站與 YT 每天各 1000 連續 7 天，或單片 10000",
   "site_7d_days": [
    "2026-12-15",
    "2026-12-16",
    "2026-12-17"
   ],
-  "yt_7d_total": 443,
-  "site_note": "12/17 只到中午"
+  "passed": false,
+  "note": "門檻（2026-12-17 起只看網站）：網站每天 ≥1000 連續 7 天；YT 停更不列入",
+  "yt": "停更",
+  "cards_goal": "2027-01-13 前累計 100 張工卡，目前 0"
  },
  "music_used": [
   {
@@ -548,26 +630,13 @@
   }
  ],
  "music_missing": 0,
- "queue": [
-  {
-   "type": "verify",
-   "what": "確認 eknI9GhF97k（16:00）與 8qrRul1P5dI（20:00）已自動公開；兩支都公開就把 run.ok 改 true，不用再做新影片。沒公開就到 Studio 改成公開"
-  },
-  {
-   "type": "index",
-   "url": "https://xinsuan-whoknows.github.io/zhizao.html",
-   "what": "12/18 到 Search Console 網址審查要求建立索引；同時查 cangguan.html"
-  }
- ],
+ "queue": [],
  "run": {
-  "d": "2026-12-17",
+  "d": "2026-12-18",
   "slot": "12:00",
-  "ok": false,
-  "why": "文章與 Shorts A 已上線加音樂；Shorts B 已上傳加音樂、排定 20:00 公開，公開後才算成功",
-  "article": "https://xinsuan-whoknows.github.io/zhizao.html",
-  "short": "https://youtube.com/shorts/YLH0_l2xhsc",
-  "short_b": "https://youtube.com/shorts/8qrRul1P5dI",
-  "music": "Café e Leitura／Sunday Rain／Decisions"
+  "ok": true,
+  "why": "新 SEO 文章 shebei.html 已上線（YT 停更，不列入成功標準）",
+  "article": "https://xinsuan-whoknows.github.io/shebei.html"
  },
  "subs": 1,
  "seo_list": [
@@ -575,10 +644,10 @@
    "title": "生管最常吞下的 8 句話",
    "url": "https://xinsuan-whoknows.github.io/shengguan.html",
    "d": "2026-12-13",
-   "impr": 0,
+   "impr": 1,
    "clicks": 0,
-   "pos": null,
-   "tag": "⚪ 還沒曝光（Google 尚未認識這個網址，12/17 已要求建立索引）"
+   "pos": 9,
+   "tag": "🟡 有曝光沒點擊（曝光 1、排名 9，資料到 12/16）"
   },
   {
    "title": "採購最常吞下的 8 句話",
@@ -605,7 +674,7 @@
    "impr": 0,
    "clicks": 0,
    "pos": null,
-   "tag": "⚪ 還沒曝光（未滿 7 天）"
+   "tag": "⚪ 還沒曝光（第 3 天，12/18 已要求建立索引）"
   },
   {
    "title": "假日一直被叫回來加班怎麼辦？製造現場最常吞下的 8 句話",
@@ -614,7 +683,16 @@
    "impr": 0,
    "clicks": 0,
    "pos": null,
-   "tag": "⚪ 還沒曝光（12/17 發布；要求建立索引被擋：當日配額已滿，12/18 再送）"
+   "tag": "⚪ 還沒曝光（12/18 已要求建立索引）"
+  },
+  {
+   "title": "機台壞了報修，為什麼等兩天才有人來？設備人最常吞下的 8 句話",
+   "url": "https://xinsuan-whoknows.github.io/shebei.html",
+   "d": "2026-12-18",
+   "impr": 0,
+   "clicks": 0,
+   "pos": null,
+   "tag": "⚪ 還沒曝光（12/18 發布）"
   }
  ],
  "video_template": "ops/shorts_template.html＋ops/shorts_render.js：node shorts_render.js <A|B|C> 15 輸出.mp4；改 HTML 裡的字就能做下一支"
