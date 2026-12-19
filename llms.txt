@@ -13,4 +13,5 @@
 - 文章：假日一直被叫回來加班怎麼辦？製造現場最常吞下的 8 句話（休息日與例假的差別、等料、換線、交班、異常回報的根因與改善）: https://xinsuan-whoknows.github.io/zhizao.html
 - 文章：機台壞了報修，為什麼等兩天才有人來？設備人最常吞下的 8 句話（報修單拆四個時間、備品、保養被擠掉、一人顧全廠的根因與改善）: https://xinsuan-whoknows.github.io/shebei.html
 - 文章：客戶一直改單怎麼辦？業務最常吞下的 8 句話（改單分紅黃綠三區、交期、亂接單、報價成本、延誤與客訴的根因與改善）: https://xinsuan-whoknows.github.io/yewu.html
+- 文章：新人來三天就走怎麼辦？人資最常吞下的 8 句話（新人第一個月四個檢查點、招不到人、加班時數上限、考績、排班、薪資、勞檢的根因與改善）: https://xinsuan-whoknows.github.io/renzi.html
 - 各部門文章目錄: https://xinsuan-whoknows.github.io/articles.html
