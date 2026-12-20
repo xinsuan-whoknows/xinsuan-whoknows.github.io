@@ -564,7 +564,8 @@
    "done": [
     "renzi.html 上線（人資：新人來三天就走怎麼辦），文章目錄、首頁人資連結、sitemap、llms.txt、業務文底部連結更新",
     "生管文第一屏加內部連結（業務、採購、人資）",
-    "Search Console：yewu.html、shebei.html 已要求建立索引；資料仍到 12/17（28 天曝光 6、點擊 1）"
+    "Search Console：yewu.html、shebei.html 已要求建立索引；資料仍到 12/17（28 天曝光 6、點擊 1）",
+    "12:03 趟確認 renzi.html 線上正常；造訪 12/20 中午 8 人、工卡 0"
    ],
    "change": {
     "what": "生管文（唯一有點擊）第一屏加 3 條內部連結",
@@ -789,7 +790,12 @@
      "renzi.html": "超過配額"
     }
    },
-   "yt": "停更"
+   "yt": "停更",
+   "site_12_20_noon": 8,
+   "backend_12_20_noon": {
+    "total": 0,
+    "today": 0
+   }
   }
  ],
  "gate": {
@@ -875,7 +881,8 @@
   "slot": "12:00（排程延遲，07:03 開跑）",
   "ok": true,
   "why": "新 SEO 文章 renzi.html 已上線（未辯論，原因見文章 debate）",
-  "article": "https://xinsuan-whoknows.github.io/renzi.html"
+  "article": "https://xinsuan-whoknows.github.io/renzi.html",
+  "recheck": "12:03 趟：今天文章 renzi.html 已上線（線上 200、sitemap 有），不再做第二篇；renzi.html 索引配額仍在同一太平洋日，留到 12/21"
  },
  "subs": 1,
  "seo_list": [
