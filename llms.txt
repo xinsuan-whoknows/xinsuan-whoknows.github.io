@@ -15,4 +15,5 @@
 - 文章：客戶一直改單怎麼辦？業務最常吞下的 8 句話（改單分紅黃綠三區、交期、亂接單、報價成本、延誤與客訴的根因與改善）: https://xinsuan-whoknows.github.io/yewu.html
 - 文章：新人來三天就走怎麼辦？人資最常吞下的 8 句話（新人第一個月四個檢查點、招不到人、加班時數上限、考績、排班、薪資、勞檢的根因與改善）: https://xinsuan-whoknows.github.io/renzi.html
 - 文章：客戶貨款一直拖怎麼辦？財務最常吞下的 8 句話（逾期帳款四種原因、貨款兩年時效、對帳、請款單據、退貨折讓、成本的根因與改善）: https://xinsuan-whoknows.github.io/caiwu.html
+- 文章：員工都不願意扛責任怎麼辦？老闆最常吞下的 8 句話（問站不問人、心理安全感、急單取捨、罰款回到哪一站、接班的根因與改善）: https://xinsuan-whoknows.github.io/laoban.html
 - 各部門文章目錄: https://xinsuan-whoknows.github.io/articles.html
