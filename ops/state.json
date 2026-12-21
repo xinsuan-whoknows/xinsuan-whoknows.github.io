@@ -292,7 +292,8 @@
      "台灣中小企業接班數字——沒查到原始來源，不用"
     ],
     "note": "未辯論：開 ChatGPT／Gemini 分頁仍等創辦人決定是否放行；Claude 照四條件自審（來源：Google re:Work 180 個團隊、5 條件依重要性排序）"
-   }
+   },
+   "index_requested": "12/21 送出被拒：超過配額，12/22 再送"
   }
  ],
  "shorts": [
@@ -688,7 +689,7 @@
    },
    "done": [
     "laoban.html 上線（老闆：員工都不願意扛責任怎麼辦），十個部門全部寫完；文章目錄、首頁老闆連結、sitemap、llms.txt、財務文底部連結更新",
-    "Search Console：renzi.html、caiwu.html 已要求建立索引（queue 清空）；讀到 12/19：28 天曝光 16、點擊 1；已編入 6 頁",
+    "Search Console：renzi.html、caiwu.html 已要求建立索引（queue 清空）；讀到 12/19：28 天曝光 16、點擊 1；已編入 6 頁；laoban.html 送出時超過配額",
     "IndexNow：送了 12 個網址＋laoban"
    ],
    "change": {
@@ -698,6 +699,7 @@
     "base": "造訪 12/20 9 人、工卡 0"
    },
    "stuck": [
+    "laoban.html 要求建立索引：超過配額，留 queue",
     "sitemap 仍無法擷取（上次讀取空白）",
     "三方 AI 辯論：仍等創辦人決定是否放行開 ChatGPT／Gemini 分頁"
    ],
@@ -1078,7 +1080,12 @@
   }
  ],
  "music_missing": 0,
- "queue": [],
+ "queue": [
+  {
+   "d": "2026-12-21",
+   "what": "Search Console 要求建立索引 laoban.html（12/21 超過配額）"
+  }
+ ],
  "run": {
   "d": "2026-12-21",
   "slot": "12:00（12:03 開跑）",
