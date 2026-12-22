@@ -293,7 +293,7 @@
     ],
     "note": "未辯論：開 ChatGPT／Gemini 分頁仍等創辦人決定是否放行；Claude 照四條件自審（來源：Google re:Work 180 個團隊、5 條件依重要性排序）"
    },
-   "index_requested": "12/21、12/22 送出都超過配額，12/23 再送",
+   "index_requested": "2026-12-22",
    "gsc_read": "2026-12-22 05:55",
    "gsc_asof": "2026-12-19"
   },
@@ -312,7 +312,7 @@
    "byline": true,
    "faq": true,
    "indexnow": "2026-12-22",
-   "index_requested": "未送（配額已滿），12/23 送",
+   "index_requested": "2026-12-22",
    "debate": {
     "d": "2026-12-22",
     "ais": [],
@@ -771,6 +771,24 @@
     "看的人：robots.txt 宣告 sitemap、索引每天只送 1–2 頁——robots 已有宣告；配額被其他項目用完，無法控制",
     "看的人：文末一鍵「我也遇過」打卡＋分享圖卡——候選，屬版面改動，先不做"
    ]
+  },
+  {
+   "d": "2026-12-22",
+   "slot": "13:55（12:00 排程延後觸發）",
+   "total": 0,
+   "today": 0,
+   "top": {
+    "s": [],
+    "c": []
+   },
+   "done": [
+    "今天文章 jiaban.html 已於 05:54 上線（線上 200），不重複寫",
+    "Search Console：laoban.html、jiaban.html 已要求建立索引（queue 清空）",
+    "造訪計數 12/22 到 13:55 共 2 人；後端累計工卡 0"
+   ],
+   "stuck": [],
+   "next": "15:00 那趟：今天已成功，不補跑；12/23 寫下一篇單句深入（薪水或委屈方向）",
+   "fix": []
   }
  ],
  "topics": [
@@ -1108,6 +1126,25 @@
    },
    "indexnow": "12/22 送 jiaban、articles、renzi",
    "yt": "停更"
+  },
+  {
+   "d": "2026-12-22",
+   "slot": "13:55",
+   "site_visits_by_day": {
+    "2026-12-22": 2
+   },
+   "site_note": "12/22 到 13:55，未滿一天",
+   "cards_total": 0,
+   "cards_today": 0,
+   "top_c": [],
+   "top_s": [],
+   "gsc": {
+    "index_requests": {
+     "laoban.html": "12/22 已送",
+     "jiaban.html": "12/22 已送"
+    }
+   },
+   "yt": "停更"
   }
  ],
  "gate": {
@@ -1187,18 +1224,17 @@
   }
  ],
  "music_missing": 0,
- "queue": [
-  {
-   "d": "2026-12-22",
-   "what": "Search Console 要求建立索引 laoban.html、jiaban.html（12/22 超過配額）"
-  }
- ],
+ "queue": [],
  "run": {
   "d": "2026-12-22",
   "slot": "22:00 排程（12/22 05:49 觸發）",
   "ok": true,
   "why": "今天文章 jiaban.html 已上線（第一篇單句深入）",
-  "article": "https://xinsuan-whoknows.github.io/jiaban.html"
+  "article": "https://xinsuan-whoknows.github.io/jiaban.html",
+  "noon": {
+   "t": "2026-12-22 13:55",
+   "note": "今天已成功（jiaban），只清 queue"
+  }
  },
  "subs": 1,
  "seo_list": [
