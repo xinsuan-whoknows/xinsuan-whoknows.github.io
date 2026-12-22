@@ -18,3 +18,5 @@
 - 文章：員工都不願意扛責任怎麼辦？老闆最常吞下的 8 句話（問站不問人、心理安全感、急單取捨、罰款回到哪一站、接班的根因與改善）: https://xinsuan-whoknows.github.io/laoban.html
 - 一句話深入：加班時數被壓、工作做不完怎麼辦？（沒申請也算加班嗎、46／54／138 小時上限、平日加班費試算、把時數換成工作量去談）: https://xinsuan-whoknows.github.io/jiaban.html
 - 各部門文章目錄: https://xinsuan-whoknows.github.io/articles.html
+
+- [張原賓](https://xinsuan-whoknows.github.io/author.html): 辛酸誰人知的內容負責人張原賓：製造業現場 10 年、待過 5 個國家。這一頁說明他是誰、本站內容怎麼整理、發現錯誤怎麼回報。
