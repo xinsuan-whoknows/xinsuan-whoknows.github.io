@@ -209,7 +209,8 @@
     }
    },
    "index_requested": "2026-12-20",
-   "indexnow": "2026-12-21"
+   "indexnow": "2026-12-25",
+   "modified": "2026-12-25"
   },
   {
    "d": "2026-12-20",
@@ -880,6 +881,32 @@
     "看的人：樣本太小，先當假設——採用",
     "看的人：分享到社群——不採用，社群不經營"
    ]
+  },
+  {
+   "d": "2026-12-25",
+   "slot": "12:31",
+   "total": 0,
+   "today": 0,
+   "top": {
+    "s": [],
+    "c": []
+   },
+   "done": [
+    "造訪 12/24 3 人、7 天 41 人（前 7 天 26）；工卡 0",
+    "SC 官方資料到 12/22：28 天曝光 39、點擊 2；已編入 12／sitemap 16（jiaban、laoban 已編入）；SC 畫面到 12/23：曝光 60、點擊 3",
+    "SEO B 類：yewu.html 加改單實例，dateModified、sitemap、llms.txt 更新；IndexNow 送 yewu",
+    "Search Console：articles.html 要求建立索引；shebei.html 之前已送，不重送"
+   ],
+   "stuck": [
+    "sitemap 仍「等待中、從未讀取」",
+    "RULES 第四十三節（12/25）寫辛酸 YT 恢復每天 1 支，與本排程「YT 停更」衝突，請創辦人決定；本排程不碰 YT"
+   ],
+   "next": "本週已改滿 2 頁，12/26–12/27 只記數字；yewu 2027-01-08、生管 01-07 比對；下週候選 zhizao 或 cangguan",
+   "fix": [
+    "看的人：打卡入口放第一屏——不採用，業務篇第一屏已有「我也想說一句」與打卡按鈕",
+    "看的人：標題與描述放「改單」並寫三格回法——暫緩，標題已含「客戶一直改單」、描述已寫三區，一次只改一件事",
+    "看的人：裝 GA 事件追蹤——不採用，站上只用共用造訪計數，不加追蹤"
+   ]
   }
  ],
  "topics": [
@@ -1394,32 +1421,118 @@
    },
    "indexnow": "12/24 送 shengguan",
    "yt": "停更"
+  },
+  {
+   "d": "2026-12-25",
+   "slot": "12:31",
+   "site_visits_by_day": {
+    "2026-12-24": 3
+   },
+   "site_note": "12/24 全天 3 人；12/25 到 12:40 尚無",
+   "cards_total": 0,
+   "cards_today": 0,
+   "top_c": [],
+   "top_s": [],
+   "gsc": {
+    "asof": "2026-12-22",
+    "src": "SEO 官方資料試算表",
+    "impr_28d": 39,
+    "clicks_28d": 2,
+    "pos_avg": 9.6,
+    "pages": {
+     "shengguan.html": [
+      1,
+      17,
+      11.3
+     ],
+     "caigou.html": [
+      1,
+      10,
+      10.1
+     ],
+     "yewu.html": [
+      0,
+      4,
+      7.8
+     ],
+     "zhizao.html": [
+      0,
+      3,
+      6.7
+     ],
+     "cangguan.html": [
+      0,
+      3,
+      8.0
+     ],
+     "pinguan.html": [
+      0,
+      2,
+      3.5
+     ]
+    },
+    "queries": {
+     "改單": [
+      0,
+      1,
+      9.0
+     ],
+     "生管前途": [
+      0,
+      1,
+      21.0
+     ],
+     "生管": [
+      0,
+      1,
+      29.0
+     ]
+    },
+    "indexed_pages": 12,
+    "sitemap_urls": 16,
+    "not_indexed_urls": {
+     "shebei.html": "已檢索－目前尚未建立索引（之前已要求，不重送）",
+     "articles.html": "Google 無法辨識（12/25 要求建立索引）",
+     "author.html": "Google 無法辨識",
+     "privacy.html": "Google 無法辨識"
+    },
+    "index_asof": "2026-12-25 04:46",
+    "sitemap": "等待中，上次讀取：從未",
+    "browser_total_asof_1223": {
+     "impr": 60,
+     "clicks": 3,
+     "pos": 8.9,
+     "note": "Search Console 畫面 12/13–12/23 累計，含 12/23"
+    }
+   },
+   "indexnow": "12/25 送 yewu",
+   "yt": "停更"
   }
  ],
  "gate": {
   "site_7d": [
-   14,
    7,
    2,
    9,
    9,
    6,
-   5
+   5,
+   3
   ],
   "site_7d_days": [
-   "2026-12-17",
    "2026-12-18",
    "2026-12-19",
    "2026-12-20",
    "2026-12-21",
    "2026-12-22",
-   "2026-12-23"
+   "2026-12-23",
+   "2026-12-24"
   ],
   "passed": false,
   "note": "門檻（2026-12-17 起只看網站）：網站每天 ≥1000 連續 7 天；YT 停更不列入",
   "yt": "停更",
   "cards_goal": "2027-01-13 前累計 100 張工卡，目前 0",
-  "note2": "12/24 讀：7 天（12/17–12/23）52 人（約 7.4 人／天），前 7 天只有 12/15、12/16 有資料（12 人）↑；工卡 0"
+  "note2": "12/25 讀：7 天（12/18–12/24）41 人（約 5.9 人／天），前 7 天（12/11–12/17）26 人 ↑；工卡 0"
  },
  "music_used": [
   {
@@ -1473,26 +1586,15 @@
   }
  ],
  "music_missing": 0,
- "queue": [
-  {
-   "kind": "要求建立索引",
-   "urls": [
-    "https://xinsuan-whoknows.github.io/jiaban.html",
-    "https://xinsuan-whoknows.github.io/laoban.html",
-    "https://xinsuan-whoknows.github.io/shebei.html",
-    "https://xinsuan-whoknows.github.io/xinzi.html"
-   ],
-   "why": "RULES 第四十節：㗊品 4 頁送完前其他站不按要求建立索引；之後每天最多 2 頁"
-  }
- ],
+ "queue": [],
  "run": {
-  "d": "2026-12-24",
-  "slot": "12:45",
+  "d": "2026-12-25",
+  "slot": "12:31",
   "ok": true,
-  "why": "網站數字已記；SEO B 類改 1 頁（shengguan.html 加直接回答）",
+  "why": "網站數字已記；SEO B 類改 1 頁（yewu.html 加改單實例）",
   "seo_week": {
    "week": "2026-12-21~27",
-   "edits": 1
+   "edits": 2
   }
  },
  "subs": 1,
@@ -1620,6 +1722,18 @@
     "asof": "2026-12-22"
    },
    "due": "2027-01-07"
+  },
+  {
+   "d": "2026-12-25",
+   "url": "https://xinsuan-whoknows.github.io/yewu.html",
+   "w": "開頭「回客戶照抄這三格」下加一段實例（出貨前 10 天 500→800 件，落黃區，照三格回）並連到生管篇；標題不變（排名 6–15：補實例）",
+   "b": {
+    "impr": 4,
+    "clicks": 0,
+    "pos": 7.8,
+    "asof": "2026-12-22"
+   },
+   "due": "2027-01-08"
   }
  ]
 }
