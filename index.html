@@ -229,7 +229,7 @@ footer{padding:14px;font-size:13px;color:#a39d93;text-align:center}
 
  <button class="go" id="go" disabled>喀！打卡</button>
  <p class="hint" id="hint">自己寫的話限 50 字，請不要寫人名和工廠名</p>
- <a id="artlink" href="renzi.html#s5" style="color:#f2d14b;font-weight:700;font-size:15px">請 1 天病假，全勤最多扣多少？看答案 →</a>
+ <a id="artlink" href="xinzi.html" style="color:#f2d14b;font-weight:700;font-size:15px">特休沒休完，年底會作廢嗎？點一下看答案</a>
 
  <div class="wall" id="wall"></div>
  <div class="row2"><button class="go" id="more" hidden>看看其他人 →</button><button class="ghost" id="again" hidden>再寫一張</button></div>
@@ -328,7 +328,7 @@ const BAN=[/https?:\/\//i,/www\./i,/\.(com|net|tw|cc|xyz)\b/i,/加\s*(賴|line|L
 const CURSE=/(幹你娘|王八蛋|雞掰|垃圾人)/g;
 const HOT=[['製造',0],['人資',2],['人資',6],['業務',7]];
 function drawChips(){const D=Object.keys(DCH);
- {const a=document.getElementById('artlink');if(a){const f=dept&&ART[dept];a.href=f||'renzi.html#s5';a.textContent=f?`你是${dept}嗎？看〈${dept}最常吞下的 8 句話〉和改善方法 →`:'請 1 天病假，全勤最多扣多少？看答案 →'}}
+ {const a=document.getElementById('artlink');if(a){const f=dept&&ART[dept];a.href=f||'xinzi.html';a.textContent=f?`你是${dept}嗎？看〈${dept}最常吞下的 8 句話〉和改善方法 →`:'特休沒休完，年底會作廢嗎？點一下看答案';a.onclick=f?null:e=>{e.preventDefault();a.onclick=null;a.textContent='不會，要換成錢：月薪 36,000、剩 5 天＝6,000 元（勞基法第 38 條）。你也有薪水的委屈？點上面一句打卡，或按這裡看薪水規定 →'}}}
  $('#depts').innerHTML=D.map(d=>`<button class="dp ${d===dept?'on':''}" data-d="${d}">${d==='老闆'?'我是老闆':d}</button>`).join('');
  $('#chips').innerHTML=dept?DCH[dept].map((c,i)=>`<button class="chip" data-c="${i}">${esc(c[0])}</button>`).join('')+'<button class="chip other" data-c="o">其他：我自己寫（50 字內）</button><p class="src">這 8 句整理自網路上工廠人的公開心得；旁邊的人數是大家在這裡真的按過的。</p>':'<p class="sub" style="grid-column:1/-1;margin:6px 0">不知道從哪開始？這 4 句點一下就能打卡，或先點上面你的部門。</p>'+HOT.map(([d,i])=>`<button class="chip" data-h="${d}" data-c="${i}">${esc(DCH[d][i][0])}</button>`).join('')}
 drawChips();
